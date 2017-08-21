@@ -2,7 +2,7 @@
 
 08/28 - [Zack EPAF]
 
-09/04 -
+09/04 - Markdown Tutorial
 
 09/11 -
 
