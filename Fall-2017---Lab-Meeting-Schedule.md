@@ -1,32 +1,32 @@
-08/21 - First Meeting
+08/21 - Zack - First Meeting
 
 08/28 - [Zack EPAF]
 
-09/04 - Markdown Tutorial
+09/04 - [Hurricane]
 
-09/11 -
+09/11 - [Hurricane]
 
 09/18 - [Zack ASHS]
 
-09/25 -
+09/25 - Zack - Lab Organization
 
-10/02 -
+10/02 - Thioro - Cover crops
 
-10/09 -
+10/09 - Zack - Agroecosystem Concept
 
-10/16 -
+10/16 - Zack - Early Career Seed Grant Review
 
-10/23 - [Zack ASA]
+10/23 - Zack - Lab meeting proceedures
 
 10/30 -
 
-11/06 -
+11/06 - 
 
-11/13 -
+11/13 - [Zack Travel]
 
 11/20 -
 
-11/27 -
+11/27 - [Zack Travel]
 
 12/04 -
 
