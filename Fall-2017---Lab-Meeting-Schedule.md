@@ -18,9 +18,9 @@
 
 10/23 - Zack - Lab meeting proceedures
 
-10/30 -
+10/30 - Thioro - Endnote
 
-11/06 - 
+11/06 - Wendy
 
 11/13 - [Zack Travel]
 
@@ -30,7 +30,7 @@
 
 12/04 -
 
-12/11 -
+12/11 - Wendy
 
 12/18 -
 
