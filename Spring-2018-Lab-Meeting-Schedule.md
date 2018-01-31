@@ -1,14 +1,14 @@
-Jan 31 - Blog article drafts
+Jan 31 - Zack - lab culture and workflow
 
-Feb 7 - 
+Feb 7 - Romain - data presentation
 
-Feb 14 -
+Feb 14 - Zack - 9 simple ways / example automation activity
 
-Feb 21 - Wendy -
+Feb 21 - Thioro - proposal presentation (Wendy)
 
-Feb 28 -
+Feb 28 - 
 
-Mar 7 -
+Mar 7 - Thioro - statistical designs
 
 Mar 14 -
 
