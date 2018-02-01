@@ -1,1 +1,22 @@
 Welcome to the lab-wiki wiki!
+
+This is the central organizing location for the TREC Agroecology Lab. Browse the pages of the wiki to stay up-to-date on our activities and contribute to the lab.
+
+### Personnel Docs
+
+- Getting Started in the Lab 
+- Personal Evaluations
+- Student References
+
+### Agroecology Materials
+
+- [Agroecology Reading List](https://github.com/TREC-Agroecology/lab-wiki/wiki/Reading-List)
+
+### Working with Computers
+
+- [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/)
+
+### Lab Meeting Schedules
+
+- [Spring 2018](https://github.com/TREC-Agroecology/lab-wiki/wiki/Spring-2018-Lab-Meeting-Schedule)
+- [Fall 2017](https://github.com/TREC-Agroecology/lab-wiki/wiki/Fall-2017---Lab-Meeting-Schedule)
