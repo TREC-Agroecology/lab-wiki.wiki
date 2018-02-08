@@ -5,7 +5,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 ### Personnel Docs
 
 - [Getting Started in the Lab](https://github.com/TREC-Agroecology/lab-wiki/wiki/Getting-Started-in-the-Lab) 
-- Personal Evaluations
+- [Personnel Evaluations](https://github.com/TREC-Agroecology/lab-wiki/wiki/Annual-Personal-Evaluations)
 - Student References
 
 ### Agroecology Materials
