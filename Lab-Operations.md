@@ -20,4 +20,9 @@ Most organizations have standard operating procedures for complex routine tasks 
    - Or else, revise companion metadata/changes `.txt` file to reflect changes.
 4) Communicate your progress to your project collaborators. *This is not necessary if the project is version controlled.*
 
+## Data Management
+
+- File naming and data formatting as per [Karl Broman's Data Organization](http://kbroman.org/dataorg/)
+- Database structure as per [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/materials/database-structure/)
+
 
