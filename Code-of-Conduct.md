@@ -1,6 +1,3 @@
-
-## TREC Agroecology Code of Conduct
-
 ### Our Pledge
 
 In the interest of fostering an open and welcoming environment, we pledge to make participation in our project, our lab, and our community a welcoming and harassment-free experience for everyone, regardless of age, body size, 
@@ -36,34 +33,35 @@ Project organizers are responsible for clarifying the standards of acceptable
 behavior and are expected to take appropriate and fair corrective action in
 response to any instances of unacceptable behavior. Any manner of misconduct or
 uncomfortable situation should be brought the the attention of lab leadership
-(e.g., Zack) or TREC Administration (e.g., Maria Bernal, Jonathan Crane, or 
-Gilly Evans). Be sure to familiarize yourself withthe University of Florida 
-Resources regarding acceptable behavior:
-   - [Division of Student Affairs Sexual Harassment](http://www.ufsa.ufl.edu/faculty_staff/fees_resources_policies/addressing_sexual_misconduct/)
+or TREC Administration (*see Enforcement*). Be sure to familiarize yourself with 
+the University of Florida Resources regarding acceptable behavior:
+   - [Division of Student Affairs](http://www.ufsa.ufl.edu/faculty_staff/fees_resources_policies/addressing_sexual_misconduct/)
    - [Human Resource Services](http://hr.ufl.edu/manager-resources/recruitment-staffing/institutional-equity-diversity/resources/harassment/)
 
 
 ## Scope
 
 This Code of Conduct applies both within project spaces and in public spaces
-when an individual is representing the project or its community. Examples of
-representing a project or community include using an official project e-mail
-address, posting via an official social media account, or acting as an appointed
-representative at an online or offline event. Representation of a project may be
-further defined and clarified by project maintainers.
+when an individual is representing our lab and community. Examples of
+representing our lab, research station, or community include using a UF e-mail 
+address, posting via a UF social media account or blog, or acting as an
+appointed representative at an online or offline event. Representation of the
+lab may be further defined and clarified by lab leadership or administrators.
 
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the project team at [INSERT EMAIL ADDRESS]. All
-complaints will be reviewed and investigated and will result in a response that
-is deemed necessary and appropriate to the circumstances. The project team is
-obligated to maintain confidentiality with regard to the reporter of an incident.
-Further details of specific enforcement policies may be posted separately.
-
-Project maintainers who do not follow or enforce the Code of Conduct in good
-faith may face temporary or permanent repercussions as determined by other
-members of the project's leadership.
+reported by contacting any of the following responsible leadership in person or 
+via email:
+   - Zack Brym, TREC Agroecology - brymz@ufl.edu
+   - Maria Bernal, TREC Operations Manager - mariaebernal@ufl.edu
+   - Jonathan Crane,  TREC Associate Center Director - jhcr@ufl.edu
+   - Gilly Evans, TREC Interim Center Director - eaevans@ufl.edu 
+Complaints *will* be reviewed and investigated and *will* result in a response 
+that is deemed appropriate to the circumstances. Contacted leadership is 
+obligated to maintain confidentiality with regard to the reporter of an
+incident. Enforcement will be carried our as per the policies established by the 
+University of Florida Offices of Employee Relations and Human Resource Services.
 
 ## Attribution
 
