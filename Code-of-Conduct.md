@@ -1,15 +1,14 @@
-# Contributor Covenant Code of Conduct
 
-## Our Pledge
+## TREC Agroecology Code of Conduct
 
-In the interest of fostering an open and welcoming environment, we as
-contributors and maintainers pledge to making participation in our project and
-our community a harassment-free experience for everyone, regardless of age, body
-size, disability, ethnicity, gender identity and expression, level of experience,
+### Our Pledge
+
+In the interest of fostering an open and welcoming environment, we pledge to make participation in our project, our lab, and our community a welcoming and harassment-free experience for everyone, regardless of age, body size, 
+disability, ethnicity, gender identity and expression, level of experience,
 education, socio-economic status, nationality, personal appearance, race,
 religion, or sexual identity and orientation.
 
-## Our Standards
+### Our Standards
 
 Examples of behavior that contributes to creating a positive environment
 include:
@@ -33,15 +32,16 @@ Examples of unacceptable behavior by participants include:
 
 ## Our Responsibilities
 
-Project maintainers are responsible for clarifying the standards of acceptable
+Project organizers are responsible for clarifying the standards of acceptable
 behavior and are expected to take appropriate and fair corrective action in
-response to any instances of unacceptable behavior.
+response to any instances of unacceptable behavior. Any manner of misconduct or
+uncomfortable situation should be brought the the attention of lab leadership
+(e.g., Zack) or TREC Administration (e.g., Maria Bernal, Jonathan Crane, or 
+Gilly Evans). Be sure to familiarize yourself withthe University of Florida 
+Resources regarding acceptable behavior:
+   - [Division of Student Affairs Sexual Harassment](http://www.ufsa.ufl.edu/faculty_staff/fees_resources_policies/addressing_sexual_misconduct/)
+   - [Human Resource Services](http://hr.ufl.edu/manager-resources/recruitment-staffing/institutional-equity-diversity/resources/harassment/)
 
-Project maintainers have the right and responsibility to remove, edit, or
-reject comments, commits, code, wiki edits, issues, and other contributions
-that are not aligned to this Code of Conduct, or to ban temporarily or
-permanently any contributor for other behaviors that they deem inappropriate,
-threatening, offensive, or harmful.
 
 ## Scope
 
@@ -67,8 +67,5 @@ members of the project's leadership.
 
 ## Attribution
 
-This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 1.4,
-available at https://www.contributor-covenant.org/version/1/4/code-of-conduct.html
-
-[homepage]: https://www.contributor-covenant.org
+This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html).
 
