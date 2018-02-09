@@ -27,7 +27,7 @@ Examples of unacceptable behavior by participants include:
 * Other conduct which could reasonably be considered inappropriate in a
   professional setting
 
-## Our Responsibilities
+### Our Responsibilities
 
 Project organizers are responsible for clarifying the standards of acceptable
 behavior and are expected to take appropriate and fair corrective action in
@@ -39,16 +39,16 @@ the University of Florida Resources regarding acceptable behavior:
    - [Human Resource Services](http://hr.ufl.edu/manager-resources/recruitment-staffing/institutional-equity-diversity/resources/harassment/)
 
 
-## Scope
+### Scope
 
-This Code of Conduct applies both within project spaces and in public spaces
+This Code of Conduct applies both within lab spaces and in public spaces
 when an individual is representing our lab and community. Examples of
 representing our lab, research station, or community include using a UF e-mail 
 address, posting via a UF social media account or blog, or acting as an
 appointed representative at an online or offline event. Representation of the
 lab may be further defined and clarified by lab leadership or administrators.
 
-## Enforcement
+### Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported by contacting any of the following responsible leadership in person or 
@@ -57,13 +57,14 @@ via email:
    - Maria Bernal, TREC Operations Manager - mariaebernal@ufl.edu
    - Jonathan Crane,  TREC Associate Center Director - jhcr@ufl.edu
    - Gilly Evans, TREC Interim Center Director - eaevans@ufl.edu 
+
 Complaints *will* be reviewed and investigated and *will* result in a response 
 that is deemed appropriate to the circumstances. Contacted leadership is 
 obligated to maintain confidentiality with regard to the reporter of an
 incident. Enforcement will be carried our as per the policies established by the 
 University of Florida Offices of Employee Relations and Human Resource Services.
 
-## Attribution
+### Attribution
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html).
 
