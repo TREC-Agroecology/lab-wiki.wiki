@@ -2,7 +2,7 @@ Jan 31 - Zack - lab culture and workflow
 
 Feb 7 - Romain - data presentation
 
-Feb 14 - Zack - 9 simple ways / example automation activity
+Feb 14 - Zack - 9 simple ways and example automation activity
 
 Feb 21 - Thioro - proposal presentation
 
