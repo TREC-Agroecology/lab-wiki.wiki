@@ -4,9 +4,9 @@ Feb 7 - Romain - data presentation
 
 Feb 14 - Zack - 9 simple ways and example automation activity
 
-Feb 21 - Thioro - proposal presentation
+Feb 21 - Cancelled
 
-Feb 28 - 
+Feb 28 - Thioro - proposal presentation
 
 Mar 7 - Thioro - statistical designs
 
