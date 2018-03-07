@@ -6,11 +6,11 @@ Feb 14 - Zack - 9 simple ways and example automation activity
 
 Feb 21 - Cancelled
 
-Feb 28 - Thioro - proposal presentation
+Feb 28 - Quick meet up
 
 Mar 7 - Thioro - statistical designs
 
-Mar 14 -
+Mar 14 - Cancelled
 
 Mar 21 - Wendy -
 
