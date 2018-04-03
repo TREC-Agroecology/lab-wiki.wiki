@@ -7,7 +7,7 @@ Most organizations have standard operating procedures for complex routine tasks 
 ### New File
 
 1) Generate new file in desired program.
-2) Save file to appropriate folder in the `Agronomy/` shared folder using naming [best practices](http://kbroman.org/dataorg/) (e.g., `Zack-manuscript.docx`)
+2) Save file to appropriate folder in the `Agronomy/` shared folder using naming [best practices](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-naming) (e.g., `Zack-manuscript.docx`)
 3) - If appropriate file type (e.g., data, code), commit to data repository.
    - Or else, generate or revise companion metadata/changes `.txt` file. The file should have a similar name to the file it references (e.g., `Zack-manuscript-changes.txt`).
 4) Communicate your progress to your project collaborators. *This is not necessary if the project is version controlled.*
