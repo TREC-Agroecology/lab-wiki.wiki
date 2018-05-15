@@ -8,6 +8,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Personnel Evaluations](https://github.com/TREC-Agroecology/lab-wiki/wiki/Annual-Personal-Evaluations)
 - [Lab SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Operations)
 - [Code of Conduct](https://github.com/TREC-Agroecology/lab-wiki/wiki/code-of-conduct)
+- [Authorship Guidelines](https://github.com/TREC-Agroecology/lab-wiki/wiki/Authorship-Guidelines)
 - Student References
 
 ### Agroecology Materials
