@@ -6,6 +6,31 @@
 
 9/26 -
 
+10/3 -
+
+10/10 -
+
+10/17 -
+
+10/24 -
+
+10/31 -
+
+11/7 - *Zack at ASA/CSSA Meeting*
+
+11/14 -
+
+11/21 - *Break for Thanksgiving*
+
+11/28 - *Zack at IFAS Sustainable Ag Sharing Day*
+
+12/5 -
+
+12/12 -
+
+12/19 -
+
+
 #### Topics to add for discussion
 - NEON sampling protocol
 - Crop ecophysiology activity
