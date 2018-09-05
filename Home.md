@@ -22,5 +22,6 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 
 ### Lab Meeting Schedules
 
+- [Fall 2018](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Meetings-Fall-2018)
 - [Spring 2018](https://github.com/TREC-Agroecology/lab-wiki/wiki/Spring-2018-Lab-Meeting-Schedule)
 - [Fall 2017](https://github.com/TREC-Agroecology/lab-wiki/wiki/Fall-2017---Lab-Meeting-Schedule)
