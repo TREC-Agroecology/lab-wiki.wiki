@@ -5,3 +5,8 @@
 9/19 -
 
 9/26 -
+
+#### Topics to add for discussion
+- NEON sampling protocol
+- Crop ecophysiology activity
+- Agroecological practices
