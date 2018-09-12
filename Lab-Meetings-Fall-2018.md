@@ -2,7 +2,7 @@
 
 9/12 -
 
-9/19 -
+9/19 - Stacy - Venn diagram activity and sharing (input and feedback would be great!)
 
 9/26 -
 
@@ -10,9 +10,9 @@
 
 10/10 -
 
-10/17 -
+10/17 - 
 
-10/24 -
+10/24 - Stacy - overview of felt vs. perceived needs in farming challenges or idea sharing of interactive tools potential for agroecological decision making (context-driven agroecological practice decision making) 
 
 10/31 -
 
