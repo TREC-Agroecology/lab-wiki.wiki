@@ -7,7 +7,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Getting Started in the Lab](https://github.com/TREC-Agroecology/lab-wiki/wiki/Getting-Started-in-the-Lab) 
 - [Personnel Evaluations](https://github.com/TREC-Agroecology/lab-wiki/wiki/Annual-Personal-Evaluations)
 - [Lab SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Operations)
-- [Markdown Syntax](https://daringfireball.net/projects/markdown/basics)
+   - [Markdown Syntax](https://daringfireball.net/projects/markdown/basics)
 - [Code of Conduct](https://github.com/TREC-Agroecology/lab-wiki/wiki/code-of-conduct)
 - [Authorship Guidelines](https://github.com/TREC-Agroecology/lab-wiki/wiki/Authorship-Guidelines)
 - Student References
