@@ -4,7 +4,7 @@
 
 9/19 - Stacy - Venn diagram activity and sharing (input and feedback would be great!)
 
-9/26 - Thioro - Lab activity
+9/26 - Thioro - Lab activity (I will send the protocol via email and in GitHub)
 
 10/3 - 
 
