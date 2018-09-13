@@ -4,9 +4,9 @@
 
 9/19 - Stacy - Venn diagram activity and sharing (input and feedback would be great!)
 
-9/26 -
+9/26 - Thioro - Lab activity
 
-10/3 -
+10/3 - 
 
 10/10 -
 
