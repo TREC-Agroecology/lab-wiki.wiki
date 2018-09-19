@@ -6,7 +6,7 @@
 
 9/26 - Thioro - Lab activity (I will send the protocol via email and in GitHub)
 
-10/3 - 
+10/3 - Romain (not sure yet what i will be talking about but will be announcing it in time!)
 
 10/10 -
 
