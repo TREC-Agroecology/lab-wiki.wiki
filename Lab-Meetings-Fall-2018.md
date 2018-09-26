@@ -18,7 +18,7 @@
 
 11/7 - *Zack at ASA/CSSA Meeting*, *Stacy at Ag expo in Balm, FL*
 
-11/14 -
+11/14 -*Stacy at ECHO International Conference*
 
 11/21 - *Break for Thanksgiving*
 
