@@ -16,7 +16,7 @@
 
 10/31 -
 
-11/7 - *Zack at ASA/CSSA Meeting*
+11/7 - *Zack at ASA/CSSA Meeting* Stacy at Ag expo in Balm, FL
 
 11/14 -
 
