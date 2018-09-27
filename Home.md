@@ -27,6 +27,6 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Spring 2018](https://github.com/TREC-Agroecology/lab-wiki/wiki/Spring-2018-Lab-Meeting-Schedule)
 - [Fall 2017](https://github.com/TREC-Agroecology/lab-wiki/wiki/Fall-2017---Lab-Meeting-Schedule)
 
-### Soil and Plant Tissue Analysis_Department of Soil and Water Sciences
+### Analytical Research Laboratory (ARL)
 
 - [Access Website](http://arl.ifas.ufl.edu/ARL%20Analysis.asp)
