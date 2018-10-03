@@ -8,11 +8,11 @@
 
 10/3 - Romain - Presenting some results
 
-10/10 -
+10/10 - Cliff - Plant ID
 
-10/17 - 
+10/17 - Stacy - overview of felt vs. perceived needs in farming challenges or idea sharing of interactive tools potential for agroecological decision making (context-driven agroecological practice decision making) 
 
-10/24 - Stacy - overview of felt vs. perceived needs in farming challenges or idea sharing of interactive tools potential for agroecological decision making (context-driven agroecological practice decision making) 
+10/24 - 
 
 10/31 -
 
