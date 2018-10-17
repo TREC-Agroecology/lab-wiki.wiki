@@ -11,7 +11,8 @@
 10/10 - Cliff - Plant ID
 
 10/17 - Stacy - green manure cover crops - assessing the trade-offs in agroecological applications
-10/24 - 
+
+10/24 - Romain - ASA Talk 
 
 10/31 -
 
