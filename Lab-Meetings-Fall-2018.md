@@ -14,7 +14,7 @@
 
 10/24 - Romain - ASA Talk 
 
-10/31 -
+10/31 - Thioro - Tillage Papers
 
 11/7 - *Zack at ASA/CSSA Meeting*, *Stacy at Ag expo in Balm, FL*
 
