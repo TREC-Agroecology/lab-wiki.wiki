@@ -15,4 +15,5 @@ What are the first things you need to know when you join TREC Agroecology?
 ### TREC Agroecology Lab
 - [Sign up for GitHub](https://github.com/join?source=header-home)
 - Send an email to Zack with your GitHub `username` to request access to the wiki.
-- Send another email to Zack to request access to the lab shared folder `Agronomy/`
+- Send another email to Zack to request access to the lab shared folder `Agronomy/`.
+- Send another email to Zack with a picture and personal description for the [TREC Agroeoclogy Website](https://trec.ifas.ufl.edu/agroecology/people/).
