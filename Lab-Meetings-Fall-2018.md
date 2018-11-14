@@ -26,7 +26,7 @@
 
 12/5 -
 
-12/12 -
+12/12 - *Romain in South Korea for sesame work*
 
 12/19 -
 
