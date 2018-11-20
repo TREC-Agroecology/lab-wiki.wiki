@@ -22,7 +22,7 @@
 
 11/21 - *Break for Thanksgiving*
 
-11/28 - *Zack at IFAS Sustainable Ag Sharing Day*
+11/28 - Will - Hemp Review paper *Zack at IFAS Sustainable Ag Sharing Day*
 
 12/5 -
 
