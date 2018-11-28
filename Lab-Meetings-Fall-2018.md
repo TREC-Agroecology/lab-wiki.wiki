@@ -24,9 +24,9 @@
 
 11/28 - Will - Hemp Review paper *Zack at IFAS Sustainable Ag Sharing Day*
 
-12/5 -
+12/5 - 
 
-12/12 - *Romain in South Korea for sesame work*
+12/12 - Stacy on Economic considerations and cover cropping (will send out papers) *Romain in South Korea for sesame work*
 
 12/19 -
 
