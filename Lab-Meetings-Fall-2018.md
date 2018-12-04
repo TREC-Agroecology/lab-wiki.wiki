@@ -26,7 +26,7 @@
 
 12/5 - *Zack at TREC faculty retreat*
 
-12/12 - Stacy on Economic considerations and cover cropping (will send out papers) *Romain in South Korea for sesame work*
+12/12 - *Romain in South Korea for sesame work*
 
 12/19 -
 
