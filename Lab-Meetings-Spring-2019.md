@@ -2,7 +2,7 @@
 
 1/30 -
 
-2/6 -
+2/6 - Stacy - mass communication about agroecology (to the public)
 
 2/13 - [Zack's baby's due] -
 
