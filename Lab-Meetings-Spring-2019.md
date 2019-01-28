@@ -1,6 +1,6 @@
 1/23 - Zack - semester welcome and planning
 
-1/30 -
+1/30 - Zack - GitHub Introduction
 
 2/6 - Stacy - mass communication about agroecology (with the public)
 
