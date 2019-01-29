@@ -2,15 +2,21 @@ What are the first things you need to know when you join TREC Agroecology?
 
 ### TREC Admin
 - Set up a meeting by email with Maria Bernal in the TREC Administration Building. She will process your hire.
-- When you visit, be prepared to be introduced to the rest of the Admin staff and possibly be photographed by Joan for your official TREC portait which goes on the website.
+- When you visit, be prepared to be introduced to the rest of the Admin staff and possibly be photographed by Joan for your official TREC portrait which goes on the website.
 - Prepare any materials and complete any trainings Maria asks of you. One form you will be given is a list of mandatory UF training sessions, which you will sign and return after completing the trainings.
    - Training navigation
       - my.ufl.edu > main menu > my self service > trainings and development > my trainings > search by training code
-   - Trainings
+   - Required Trainings
+      - UF_OOC101v_OLT – Compliance:  A Collaboration for Success!
       - UF_GET803v_OLT – Maintaining a Safe & Respectful Campus
       - EHS809A - Hazardous Waste Off-Campus
       - EHS819 - Heat Stress
-      - EHS861 - Chemical Hygiene for Lab Staff
+      - EHS820 - Tractor Safety 
+      - EHS838 - Hearing Conservation
+      - EHS842 - Respiratory Protection
+      - PST501 – Property 101
+      - UF_EHS862_OLT -  Lab Safety Actions & Reactions
+      - Golf Cart Safety: https://www.youtube.com/watch?v=DBxPTf2OVrc 
 - Maria is great! Do what she says and you will be ok.
 
 ### TREC Agroecology Lab
