@@ -1,5 +1,7 @@
 What are the first things you need to know when you join TREC Agroecology?
 
+Refer to New Hire/Visitor Orientation Packet: T:\Unit\Administrative\HOW TO's\New Hire_Visitor  Orientation 8 20 18
+
 ### TREC Admin
 - Set up a meeting by email with Maria Bernal in the TREC Administration Building. She will process your hire.
 - When you visit, be prepared to be introduced to the rest of the Admin staff and possibly be photographed by Joan for your official TREC portrait which goes on the website.
