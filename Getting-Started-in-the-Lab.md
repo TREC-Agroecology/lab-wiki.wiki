@@ -1,10 +1,12 @@
 What are the first things you need to know when you join TREC Agroecology?
 
-Refer to New Hire/Visitor Orientation Packet: T:\Unit\Administrative\HOW TO's\New Hire_Visitor  Orientation 8 20 18
-
 ### TREC Admin
+
+Refer to New Hire/Visitor Orientation Packet: 
+T:\Unit\Administrative\HOW TO's\New Hire_Visitor  Orientation 8 20 18
+
 - Set up a meeting by email with Maria Bernal in the TREC Administration Building. She will process your hire.
-- When you visit, be prepared to be introduced to the rest of the Admin staff and possibly be photographed by Joan for your official TREC portrait which goes on the website.
+- When you visit, be prepared to be introduced to the rest of the Admin staff and possibly be photographed by Rosa for your official TREC portrait which goes on the website.
 - Prepare any materials and complete any trainings Maria asks of you. One form you will be given is a list of mandatory UF training sessions, which you will sign and return after completing the trainings.
    - Training navigation
       - my.ufl.edu > main menu > my self service > trainings and development > my trainings > search by training code
