@@ -10,7 +10,7 @@
 
 2/27 - Hemp Genetics
 
-3/6 -
+3/6 - [Romain at A2i]
 
 3/13 -
 
