@@ -10,18 +10,18 @@
 
 2/27 - Hemp Genetics
 
-3/6 - [Romain at A2i]
+3/6 - [Romain at A2i] - hemp model
 
 3/13 -
 
-3/20 - 
+3/20 - [Zack away] - Reading day? Root agroecology paper??
 
-3/27 -
+3/27 - [Zack away] - Reading day?
 
 4/3 -
 
-4/10 -
+4/10 - Stacy - ECHO experiment data review
 
-4/17 -
+4/17 - Will - Hemp Review Draft
 
 4/24 -
