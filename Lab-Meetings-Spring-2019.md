@@ -14,8 +14,6 @@
 
 3/13 - [Stacy with family visiting]
 
-3/14 - Daniel - FIU Symposium draft. 
-
 3/20 - [Zack away] - Reading day? Root agroecology paper??
 
 3/27 - [Zack away] - Reading day?
