@@ -18,7 +18,7 @@
 
 3/27 - [Zack away] - Reading day?
 
-4/3 -
+4/3 -Cliff presentation for Miami Blue meeting in May
 
 4/10 - Stacy - ECHO experiment data review
 
