@@ -12,7 +12,7 @@
 
 3/6 - [Romain at A2i] - hemp model
 
-3/13 -
+3/13 - [Stacy with family visiting]
 
 3/20 - [Zack away] - Reading day? Root agroecology paper??
 
