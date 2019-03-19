@@ -16,7 +16,7 @@
 
 3/20 - [Zack away] - Reading day? Root agroecology paper??
 
-3/27 - [Zack away] - Reading day?
+3/27 - Romain
 
 4/3 -Cliff presentation for Miami Blue meeting in May
 
