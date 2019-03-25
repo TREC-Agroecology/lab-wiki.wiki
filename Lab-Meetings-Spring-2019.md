@@ -18,7 +18,7 @@
 
 3/27 - Romain
 
-4/3 - Thioro - TBD
+4/3 - 
 
 4/10 - Stacy - ECHO experiment data review
 
