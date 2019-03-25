@@ -16,7 +16,7 @@
 
 3/20 - [Zack away] - Reading day? Root agroecology paper??
 
-3/27 - Romain
+3/27 - Romain - Sesame Phenology and Growing Degree Days
 
 4/3 - 
 
