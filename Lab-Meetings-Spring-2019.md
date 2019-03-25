@@ -18,10 +18,10 @@
 
 3/27 - Romain
 
-4/3 -Cliff presentation for Miami Blue meeting in May
+4/3 - Thioro - TBD
 
 4/10 - Stacy - ECHO experiment data review
 
 4/17 - Will - Hemp Review Draft
 
-4/24 - Thioro - TBD
+4/24 - Cliff presentation for Miami Blue meeting in May
