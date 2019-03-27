@@ -18,7 +18,7 @@
 
 3/27 - Romain - Sesame Phenology and Growing Degree Days
 
-4/3 - 
+4/3 - Daniel - Presentation of summer internship poster/preliminary agroecosystem research
 
 4/10 - Stacy - ECHO experiment data review
 
