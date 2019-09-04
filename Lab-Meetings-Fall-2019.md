@@ -4,7 +4,7 @@
 
 9/18 - 
 
-9/25 - Updates on sesame research from Summer 2019 + cool results
+9/25 - Romain - Updates on sesame research from Summer 2019 + cool results
 
 10/2 - 
 
