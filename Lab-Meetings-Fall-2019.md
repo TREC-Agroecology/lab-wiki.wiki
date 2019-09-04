@@ -2,7 +2,7 @@
 
 9/11 -
 
-9/18 - 
+9/18 - Will - Initial summary of VarityTrial, prep talk for meeting the following week
 
 9/25 - Romain - Updates on sesame research from Summer 2019 + cool results
 
@@ -14,7 +14,7 @@
 
 10/23 - 
 
-10/30 - 
+10/30 - Will - Hemp review paper
 
 11/6 - 
 
