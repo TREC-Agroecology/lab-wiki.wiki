@@ -1,12 +1,12 @@
 9/4 - Daniel - Lab meeting introduction
 
-9/11 -
+9/11 -_Stacy teaching (has to leave meeting at 1:30)_
 
 9/18 - Will - Initial summary of VarityTrial, prep talk for meeting the following week
 
 9/25 - Romain - Updates on sesame research from Summer 2019 + cool results
 
-10/2 - 
+10/2 - Stacy - Sunn Hemp EDIS doc review
 
 10/9 - 
 
@@ -26,7 +26,7 @@
 
 12/4 - 
 
-12/11 - 
+12/11 - Stacy - FSHS manuscript review
 
 12/18 -
 
