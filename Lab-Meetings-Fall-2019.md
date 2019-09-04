@@ -1,6 +1,6 @@
 9/4 - Daniel - Lab meeting introduction
 
-9/11 -_Stacy teaching (has to leave meeting at 1:30)_
+9/11 -_Stacy absent (has to leave meeting at 1:30)_
 
 9/18 - Will - Initial summary of VarityTrial, prep talk for meeting the following week
 
