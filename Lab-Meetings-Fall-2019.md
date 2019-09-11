@@ -12,7 +12,7 @@
 
 10/16 - 
 
-10/23 - 
+10/23 - Romain - ASA Talk prep
 
 10/30 - Will - Hemp review paper
 
