@@ -16,7 +16,7 @@
 
 10/30 - Will - Hemp review paper
 
-11/6 - 
+11/6 - Daniel - BANR 'why agroecology'
 
 11/13 -
 
