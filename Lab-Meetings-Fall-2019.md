@@ -4,11 +4,11 @@
 
 9/18 - Will - Initial summary of VarityTrial, prep talk for meeting the following week
 
-9/25 - Romain - Updates on sesame research from Summer 2019 + cool results
+9/25 - 
 
 10/2 - Stacy - Sunn Hemp EDIS doc review
 
-10/9 - 
+10/9 - Romain - Updates on sesame research from Summer 2019 + cool results
 
 10/16 - 
 
