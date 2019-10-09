@@ -10,7 +10,7 @@
 
 10/9 - Romain - Updates on sesame research from Summer 2019 + cool results
 
-10/16 - 
+10/16 - TREC 3 year Dean's Review. 
 
 10/23 - Romain - ASA Talk prep
 
