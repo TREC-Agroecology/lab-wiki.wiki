@@ -18,7 +18,7 @@
 
 11/6 - Daniel - BANR 'why agroecology'
 
-11/13 -
+11/13 - Cliff - Common weeds on open, tilled, rockdale soil in the Redlands agricultural area, Miami-Dade County, Florida (draft of EDIS publication)
 
 11/20 - Break for Thanksgiving
 
