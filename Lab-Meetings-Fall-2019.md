@@ -20,9 +20,9 @@
 
 11/13 - Cliff - Common weeds on open, tilled, rockdale soil in the Redlands agricultural area, Miami-Dade County, Florida (draft of EDIS publication)
 
-11/20 - Break for Thanksgiving
+11/20 - 
 
-11/27 - 
+11/27 - Break for Thanksgiving
 
 12/4 - 
 
