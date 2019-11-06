@@ -20,7 +20,7 @@
 
 11/13 - Cliff - Common weeds on open, tilled, rockdale soil in the Redlands agricultural area, Miami-Dade County, Florida (draft of EDIS publication)
 
-11/20 - 
+11/20 - _Stacy not here (at ECHO Conference)_
 
 11/27 - Break for Thanksgiving
 
