@@ -24,7 +24,7 @@
 
 11/27 - Break for Thanksgiving
 
-12/4 - 
+12/4 - TREC Open House
 
 12/11 - Stacy - FSHS manuscript review
 
