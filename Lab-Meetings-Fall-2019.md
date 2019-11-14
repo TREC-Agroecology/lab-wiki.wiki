@@ -28,6 +28,6 @@
 
 12/11 - Stacy - FSHS manuscript review
 
-12/18 -
+12/18 - Cliff - Localization of plant assemblages across agricultural and natural habitats
 
 Topics to add for discussion
