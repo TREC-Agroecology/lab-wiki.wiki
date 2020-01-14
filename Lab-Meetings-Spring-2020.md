@@ -1,6 +1,4 @@
-1/15 - 
-
-1/22 - 
+1/22 - First General Meeting
 
 1/29 -
 
