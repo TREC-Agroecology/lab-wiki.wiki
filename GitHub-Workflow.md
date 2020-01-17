@@ -44,7 +44,10 @@ upstream        https://github.com/TREC-agroecology/introducing-agroecology.git 
 
 ```
 
+## Practice exercise. 
+
 Add or make a change to `README.md`, commit, and push.
+
 
 ```
 git add README.md
