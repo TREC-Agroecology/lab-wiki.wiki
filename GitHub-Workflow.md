@@ -28,12 +28,12 @@ Clone your forked repository.
 
 
 Navigate to your forked repo.
-```cd introducing-agroecology
-```
+
+```cd introducing-agroecology```
 
 Set up remote.
-```
-git remote add upstream https://github.com/TREC-agroecology/introducing-agroecology.git
+
+```git remote add upstream https://github.com/TREC-agroecology/introducing-agroecology.git```
 
 git remote -v
 
