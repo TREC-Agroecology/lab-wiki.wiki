@@ -42,7 +42,7 @@ origin  https://github.com/Danielcalza/introducing-agroecology.git (push)
 upstream        https://github.com/TREC-agroecology/introducing-agroecology.git (fetch)
 upstream        https://github.com/TREC-agroecology/introducing-agroecology.git (push)
 
-```
+
 
 ## Practice exercise
 
