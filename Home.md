@@ -21,6 +21,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 
 - [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/)
 - [Statistics References](https://github.com/TREC-Agroecology/lab-wiki/wiki/Statistics-Readings)
+- [GitHub Workflow](https://github.com/TREC-Agroecology/lab-wiki/wiki/GitHub-Workflow)
 
 ### Lab Meeting Schedules
 
