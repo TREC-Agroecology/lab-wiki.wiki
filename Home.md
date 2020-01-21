@@ -8,6 +8,8 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Personnel Evaluations](https://github.com/TREC-Agroecology/lab-wiki/wiki/Annual-Personal-Evaluations)
 - [Lab SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Operations)
    - [Markdown Syntax](https://daringfireball.net/projects/markdown/basics)
+   - [GitHub Workflow](https://github.com/TREC-Agroecology/lab-wiki/wiki/GitHub-Workflow)
+
 - [Code of Conduct](https://github.com/TREC-Agroecology/lab-wiki/wiki/code-of-conduct)
 - [Authorship Guidelines](https://github.com/TREC-Agroecology/lab-wiki/wiki/Authorship-Guidelines)
 - [Agroecology Programs Resources for students](https://github.com/TREC-Agroecology/lab-wiki/wiki/Agroecology-Programs-Resources)
@@ -21,7 +23,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 
 - [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/)
 - [Statistics References](https://github.com/TREC-Agroecology/lab-wiki/wiki/Statistics-Readings)
-- [GitHub Workflow](https://github.com/TREC-Agroecology/lab-wiki/wiki/GitHub-Workflow)
+
 
 ### Lab Meeting Schedules
 
