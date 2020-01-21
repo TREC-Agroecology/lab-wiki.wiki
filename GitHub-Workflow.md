@@ -12,28 +12,26 @@
 
 Fork `Danielcalza/introducing-agroecology` from `TREC-Agroecology/introducing-agroecology`
 
-- Forks and clones - http://jlord.us/git-it/challenges/forks_and_clones.html
+Open 'Command Prompt', 'Git bash', or 'Terminal'
 
-- Fork a repo - https://help.github.com/en/articles/fork-a-repo
+Navigate to your desired repo location
+```
+cd Documents/GitHub_repository
+```
 
-Open 
-'Command Prompt'.
+Clone your forked repository
+```
+git clone https://github.com/Danielcalza/introducing-agroecology.git
+```
 
-Navigate to your desired repo location.
-```cd Documents/GitHub_repository```
+Navigate to your forked repo
+```
+cd introducing-agroecology
+```
 
-
-Clone your forked repository.
-```git clone https://github.com/Danielcalza/introducing-agroecology.git```
-
-
-Navigate to your forked repo.
-
-```cd introducing-agroecology```
-
-Set up remote.
-
-```git remote add upstream https://github.com/TREC-agroecology/introducing-agroecology.git```
+Set up remote
+```
+git remote add upstream https://github.com/TREC-agroecology/introducing-agroecology.git
 
 git remote -v
 
@@ -41,31 +39,24 @@ origin  https://github.com/Danielcalza/introducing-agroecology.git (fetch)
 origin  https://github.com/Danielcalza/introducing-agroecology.git (push)
 upstream        https://github.com/TREC-agroecology/introducing-agroecology.git (fetch)
 upstream        https://github.com/TREC-agroecology/introducing-agroecology.git (push)
-
-
-
-## Practice exercise
-
-Add or make a change to `README.md`, commit, and push.
-
-
-```
-git add README.md
-git commit -m 'README.md: some changes'
-git push origin master
-
 ```
 
-Go to GitHub.com and create a pull request.
+Pull from `upstream` to local branch `master`
+```
+git pull upstream master
+```
 
-- Pull request - https://help.github.com/en/articles/creating-a-pull-request
+Make local branch `my-work`
+```
+git checkout -b my-work
+```
 
+Make local changes, `add`, `commit`
 
-Wait for comments or merge for pull request.
+Push to `origin` from local branch
+```
+git push origin my-work
+```
 
+Create a pull request on GitHub.com
 
-After pull request merge, sync `upstream` with `origin`.
-```git pull upstream master```
-
-
-Celebrate!
