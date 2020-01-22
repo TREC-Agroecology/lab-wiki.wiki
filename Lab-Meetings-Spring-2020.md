@@ -12,7 +12,7 @@
 
 3/4 - Data carpentry*subject to change  
 
-3/11- 
+3/11- Cliff rehearses for TREC seminar to be given 3PM Thursday 3/19/20, "TREC: a diverse gallery of tropical and subtropical plants and butterflies"
 
 3/18 - Data carpentry*subject to change   
 
