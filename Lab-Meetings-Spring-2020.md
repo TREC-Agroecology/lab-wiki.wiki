@@ -1,6 +1,6 @@
 1/22 - First general meeting
 
-1/29 -
+1/29 - Paper discussion led by Luis - Impact of supplemental fertilization on chemical profile of cannabis.
 
 2/5 - Data carpentry*subject to change  
 
