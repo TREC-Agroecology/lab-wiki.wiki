@@ -1,4 +1,4 @@
-## Week 1:
+## Week 1 - Tidy Data
 
 ### Readings
 - https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989
@@ -14,3 +14,22 @@
 2) List findings as `Issue`
 2) Make revisions to data
 3) Make `Pull Request` with revisions
+
+## Week 2 - Data Management (`select()`, `filter()`, `mutate()`)
+
+### Reading
+- https://datacarpentry.org/semester-biology/readings/R-data/
+
+### Prep for meeting
+- Install R Studio
+- Install `"tidyverse"`
+- Set up R script
+```
+library(tidyverse)
+data <- read_csv("your_data_file.csv")
+```
+
+### Exercises in meeting
+- Select columns
+- Filter conditions
+- Modify data
