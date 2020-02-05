@@ -2,7 +2,7 @@
 
 1/29 - Paper discussion led by Luis - Impact of supplemental fertilization on chemical profile of cannabis.
 
-2/5 - Data carpentry*subject to change  
+2/5 - Data carpentry - [Week 1](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists)
 
 2/12 - 
 
