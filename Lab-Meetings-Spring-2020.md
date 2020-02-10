@@ -6,7 +6,7 @@
 
 2/12 - 
 
-2/19 - Data carpentry*subject to change  
+2/19 - Data carpentry - [Week 2](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists)
 
 2/26 - 
 
