@@ -20,7 +20,7 @@
 
 4/1 - Data carpentry*subject to change   
 
-4/8 - Review of Sustainable Agriculture Research and Education (SSARE) Grant proposal by Daniel 
+4/8 - Daniel - Review of Sustainable Agriculture Research and Education (SSARE) Grant proposal 
 
 4/15 - Data carpentry*subject to change   
 
