@@ -8,7 +8,7 @@
 
 2/19 - Data carpentry - [Week 2](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists)
 
-2/26 - 
+2/26 - Romain- TBD
 
 3/4 - Data carpentry*subject to change  
 
