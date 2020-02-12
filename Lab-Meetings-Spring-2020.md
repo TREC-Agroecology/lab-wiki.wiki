@@ -4,7 +4,7 @@
 
 2/5 - Data carpentry - [Week 1](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists)
 
-2/12 - 
+2/12 - Cancelled - Work on reading, writing or analysis.
 
 2/19 - Data carpentry - [Week 2](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists)
 
