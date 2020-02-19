@@ -33,3 +33,16 @@ data <- read_csv("your_data_file.csv")
 - Select columns
 - Filter conditions
 - Modify data
+
+## Week 3 - Data Management (`group_by()`, `summarize()`)
+
+### Reading
+- https://datacarpentry.org/semester-biology/readings/R-data/
+
+### Prep for meeting
+- Confirm understanding of week 2 functions
+- Familiarize yourself with data and choose treatment groups
+
+### Exercises in meeting
+- Group data by treatments
+- Produce a summary table of treatment results
