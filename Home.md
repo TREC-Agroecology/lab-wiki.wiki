@@ -13,6 +13,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Code of Conduct](https://github.com/TREC-Agroecology/lab-wiki/wiki/code-of-conduct)
 - [Authorship Guidelines](https://github.com/TREC-Agroecology/lab-wiki/wiki/Authorship-Guidelines)
 - [Agroecology Programs Resources for students](https://github.com/TREC-Agroecology/lab-wiki/wiki/Agroecology-Programs-Resources)
+- [Agronomy Department Resources for students](https://github.com/TREC-Agroecology/lab-wiki/wiki/Agronomy-Department-Resources)
 - Student References
 
 ### Agroecology Materials
