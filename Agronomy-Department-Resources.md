@@ -1,3 +1,3 @@
-#Committee Appointment Form
+### Committee Appointment Form
 
-#Program of study (MS)
+### Program of study (MS)
