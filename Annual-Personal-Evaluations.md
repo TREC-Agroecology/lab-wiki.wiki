@@ -2,7 +2,7 @@ Each year you will have an evaluation for reporting to me, TREC, and/or AGR depe
 
 ## Graduate Students
 
-- Fill out the [IDP](https://cals.ufl.edu/current-students/studentresources/idp/). Send me the signed summary page.
+- Review the [UF CALS IDP survey](https://cals.ufl.edu/current-students/studentresources/idp/). Fill out the related [Agronomy form](http://agronomy.ifas.ufl.edu/pdfs/forms/students/indivdevplan.docx).
    - IDP due after first semester and every spring thereafter.
 - Request the [AGR Graduate Student Evaluation](http://agronomy.ifas.ufl.edu/pdfs/forms/students/Graduate-Student-Evaluation-Form.rtf).
 - Schedule a meeting to complete your evaluation before March 1.
