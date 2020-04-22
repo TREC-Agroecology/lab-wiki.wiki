@@ -25,4 +25,21 @@ Most organizations have standard operating procedures for complex routine tasks 
 - File naming and data formatting as per [Karl Broman's Data Organization](http://kbroman.org/dataorg/)
 - Database structure as per [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/materials/database-structure/)
 
+## Document Management
+
+We all do a LOT of writing in the lab and most of it gets my attention, especially if we are working on something formal for submission. It is important to me that we communicate effectively throughout the writing process. 
+
+Include track changes and comments to revisions of formal manuscripts (e.g., proposal, thesis/dissertation, research manuscript, fact sheets). Just like a rebuttal letter for a peer-reviewed manuscript, I want to know what I asked to be changed and how you addressed those requests. You may not have made a revision to a comment or simply incorporated my changes. That is OK. Help me keep track.
+
+Here's a list of things that are most important to me when it comes to writing:
+
+- Organize your writing clearly with appropriate headings and topic sentences.
+- Use summary paragraphs to communicate your primary message and supporting ideas.
+- Write direct sentences.
+- Take a top-down approach to writing. Topic sentences and clear messaging is critical.
+- Avoid unnecessary linking words/phrases (i.e. however). Consider revising/reorganizing the sentence structure for more direct flow.
+- Align left, not justify.
+- Single space between sentences.
+- Do not name a citation as the subject of a sentence.
+- Do not cite the same source multiple times in consecutive sentences.
 
