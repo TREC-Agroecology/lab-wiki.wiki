@@ -4,6 +4,8 @@
 
 [The Handbook](http://agronomy.ifas.ufl.edu/pdfs/agroecgradhb.pdf) is one of the best resources available for understanding expectations and options of the Agroecology Masters and PhD programs
 
+[Graduation and Defense Timeline](http://graduateschool.ufl.edu/about-us/offices/editorial/editorial-deadlines/)
+
 ## making a program of study
 - make sure you build it out to include all of the required courses (pages 5-6, & 17 of the handbook explain)
 - fill in other courses that you are most interested in after fitting in the required courses
