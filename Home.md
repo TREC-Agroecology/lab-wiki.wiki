@@ -15,6 +15,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Agroecology Programs Resources for students](https://github.com/TREC-Agroecology/lab-wiki/wiki/Agroecology-Programs-Resources)
 - [Agronomy Department Resources for students](https://github.com/TREC-Agroecology/lab-wiki/wiki/Agronomy-Department-Resources)
 - Student References
+    - [Student awards / Travel Grants / UF Fellowships and Scholarships](https://cals.ufl.edu/current-students/student-awards/gr-awards/)
 
 ### Agroecology Materials
 
