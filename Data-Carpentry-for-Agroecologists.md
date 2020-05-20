@@ -1,67 +1,81 @@
-_This page serves as the working syllabus for the Agronomic Problems independent study for data management and analysis. Each week you will complete an assignment noted on this page. Your response to the assignment should be uploaded as commits to a personal GitHub repository ("repo"). I will be available for help, as needed, but will otherwise be monitoring your repo and commenting directly on your code or in the "Issues" tab._ 
+## Course Introduction and Structure
+
+This page serves as the working syllabus for the Agronomic Problems independent study for data management and analysis. Each week you will complete an assignment noted on this page. Your response to the assignment should be uploaded as commits to a personal GitHub repository ("repo"). I will be available for help, as needed, but will otherwise be monitoring your repo and commenting directly on your code or in the "Issues" tab. To mark your progress each week:
+
+1. Open an issue in your repository with a name like `Week1-Assignment`. You may need to set up the issue feature in `Settings` by checking the `Issues` box in `Features` Add your list of tasks for the week like:
+```
+- [ ] Set something up in my repo
+- [ ] Complete a task with the data
+```
+2. If you have trouble, describe your problem in the week's issue and tag me (`@brymz`). I will get back to you with feedback to continue the assignment. Repeat step 2, as needed
+3. When everything works well, tag me (`@brymz`) with a message that you are done for the week and close the issue.
+4. Celebrate your completion of the week's assignment.
 
 ## Week 1 - Set up
 
-### Readings
+### Reading
 - https://github.com/TREC-Agroecology/lab-wiki/wiki/GitHub-Workflow
 
 ### Assignment
-- Set up 'Command Prompt', 'Git bash', or 'Terminal' on your machine. Be sure that is accepts the command `git`.
-- Set up a new repo on GitHub from your username (eg., `brymz/ag-problems-semester`). Email me the link to your repository.
-- Open an issue in your repository with a name like `Week1-Assignment`. You may need to set up the issue feature in `Settings` by checking the `Issues` box in `Features` Add your list of tasks for the week like:
+1. Set up 'Command Prompt', 'Git bash', or 'Terminal' on your machine. Be sure that is accepts the command `git`.
+2. Set up a new repo on GitHub from your username (eg., `brymz/ag-problems-semester`). Email me the link to your repository.
+3. Open an issue in your repository with a name like `Week1-Assignment`. You may need to set up the issue feature in `Settings` by checking the `Issues` box in `Features` Add your list of tasks for the week like:
 ```
 - [ ] Email Zack the link to this repo
 - [ ] Upload a data file
 ```
-- Upload a data file that you plan to work with to the repo
-- If you have trouble, describe your problem in this week's issue and tag me `@brymz`.
-- If everything works well, tag me with a message that you are done for the week and close the issue.
+4. Upload a data file (`.csv`) that you plan to work with to the repo
+5. If you have trouble, describe your problem in this week's issue and tag me (`@brymz`).
+6. If everything works well, tag me (`@brymz`) with a message that you are done for the week and close the issue.
 
-## Week 1 - Tidy Data
+## Week 2 - Data Structure
 
-### Readings
+### Reading
 - https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989
 - Lessons 1-3 from https://datacarpentry.org/spreadsheet-ecology-lesson/
 
-### Prep for meeting
-- Have your data set in `.csv`
-- Link your data set to a GitHub repository
-- Install RStudio
+### Assignment
+1. Start a new `Wiki` page.
+2. Add a section that describe the methods used to collect the data.
+3. Add a section that details all of the column names used in the data.
+4. Review your data with a critical eye based on the readings for well structured data. List any problems or improvements you'd like to make in this week's issue.
+5. Make the appropriate changes to your data and `commit` those changes with a descriptive commit message to the repo.
+the Have your data set in `.csv`
 
-### Exercises to do in meeting
-1) Find poor data organization and formatting
-2) List findings as `Issue`
-2) Make revisions to data
-3) Make `Pull Request` with revisions
-
-## Week 2 - Data Management (`select()`, `filter()`, `mutate()`)
+## Week 3 - Analysis Plan
 
 ### Reading
-- https://datacarpentry.org/semester-biology/readings/R-data/
+- Review your research proposal.
 
-### Prep for meeting
-- Install R Studio
-- Install `"tidyverse"`
-- Set up R script
+### Assignment
+1. Consider an analysis that you would like to complete that complements or contributes to your project/thesis.
+2. Describe the analysis in your issue for the week.
+3. Reflect on the data that you uploaded. Does it match with your analysis plan? Is there other data that you need?
+4. `Commit` additional data to the repo, as necessary, not to exceed three additional data files.
+5. Complete the Week 2 assignment for the additional data files.
+
+## Week 4 - Data Management - Basic
+
+### Reading
+- https://datacarpentry.org/semester-biology/readings/R-data/; `select()`, `filter()`, `mutate()`
+
+### Assignment
+1. Install R Studio
+2. Install `"tidyverse"`
+3. Set up R script
 ```
 library(tidyverse)
 data <- read_csv("your_data_file.csv")
 ```
+4. `select` columns from your data that you will need to complete an analysis.
+5. `filter` the data for some conditions appropriate for your analysis.
+6. `mutate` the data to add an additional column.
 
-### Exercises in meeting
-- Select columns
-- Filter conditions
-- Modify data
-
-## Week 3 - Data Management (`group_by()`, `summarize()`)
+## Week 5 - Data Management - Grouping
 
 ### Reading
-- https://datacarpentry.org/semester-biology/readings/R-data/
+- https://datacarpentry.org/semester-biology/readings/R-data/; `group_by()`, `summarize()`
 
-### Prep for meeting
-- Confirm understanding of week 2 functions
-- Familiarize yourself with data and choose treatment groups
-
-### Exercises in meeting
-- Group data by treatments
-- Produce a summary table of treatment results
+### Assignment
+1. Group data by treatments (`group_by`).
+2. Produce a summary table of treatment results (`summarize`) by making an average (`mean`) and standard deviation (`sd`).
