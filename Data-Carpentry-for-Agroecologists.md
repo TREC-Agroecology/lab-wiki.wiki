@@ -8,11 +8,11 @@
 - [Week 5 - Data Management Grouping](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-5---data-management---grouping)
 - [Week 6 - Data Visualization](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-6---data-visualization)
 - [Week 7 - Pub Quality Figures](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-7---publication-quality-figures)
-- [Week 8 - Statistics]()
-- [Week 9 - Revisit Analysis Plan]()
-- [Week 10 - Advanced Programming]()
-- [Week 11 - Style Guide]()
-- [Week 12 - Course Assessment and Project Report]()
+- [Week 8 - Statistics](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-8---statistics)
+- [Week 9 - Revisit Analysis Plan](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-9---revisit-analysis-plan)
+- [Week 10 - Advanced Programming](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-10---advanced-programming)
+- [Week 11 - Style Guide](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-11---style-guide)
+- [Week 12 - Course Assessment and Project Report](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-12---project-report-and-course-assessment)
 
 ## Course Introduction and Structure
 
@@ -167,4 +167,10 @@ data <- read_csv("your_data_file.csv")
 
 ### Assignment
 1. Complete your project as per your analysis plan.
-2. Include a paragraph on your learning and feedback for future students.
+2. Include a paragraph on your learning experience and feedback for future students.
+3. Complete the following course assessment questions in an issue:
+   - Were the readings effective to provide background information to complete the assignment?
+   - Were the assignments helpful to practice programming topics presented in the reading?
+   - Was the course effectively structured around your analysis plan?
+   - What was your favorite thing about the course?
+   - How can the course be improved for future students?
