@@ -1,6 +1,22 @@
+## Contents
+
+- [Course Introduction and Structure](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#course-introduction-and-structure)
+- [Week 1 - Set Up](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-1---set-up)
+- [Week 2 - Data Structure](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-2---data-structure)
+- [Week 3 - Analysis Plan](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-3---analysis-plan)
+- [Week 4 - Data Management Basics](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-4---data-management---basic)
+- [Week 5 - Data Management Grouping](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-5---data-management---grouping)
+- [Week 6 - Data Visualization](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-6---data-visualization)
+- [Week 7 - Pub Quality Figures](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists#week-7---publication-quality-figures)
+- [Week 8 - Statistics]()
+- [Week 9 - Revisit Analysis Plan]()
+- [Week 10 - Advanced Programming]()
+- [Week 11 - Style Guide]()
+- [Week 12 - Course Assessment and Project Report]()
+
 ## Course Introduction and Structure
 
-This page serves as the working syllabus for the Agronomic Problems independent study for data management and analysis. Each week you will complete an assignment noted on this page. Your response to the assignment should be uploaded as commits to a personal GitHub repository ("repo"). I will be available for help, as needed, but will otherwise be monitoring your repo and commenting directly on your code or in the "Issues" tab. To mark your progress each week:
+This page serves as the working syllabus for the Agronomic Problems independent study for data management and analysis. Each week you will complete an assignment noted on this page. __Your response to the assignment should be uploaded as commits to a personal GitHub repository ("repo").__ I will be available for help, as needed, but will otherwise be monitoring your repo and commenting directly on your code or in the "Issues" tab. To mark your progress each week:
 
 1. Open an issue in your repository with a name like `Week1-Assignment`. You may need to set up the issue feature in `Settings` by checking the `Issues` box in `Features` Add your list of tasks for the week like:
 ```
