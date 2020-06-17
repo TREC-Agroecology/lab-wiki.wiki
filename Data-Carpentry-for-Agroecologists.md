@@ -79,3 +79,22 @@ data <- read_csv("your_data_file.csv")
 ### Assignment
 1. Group data by treatments (`group_by`).
 2. Produce a summary table of treatment results (`summarize`) by making an average (`mean`) and standard deviation (`sd`).
+
+## Week 6 - Data Visualization
+
+### Readings
+- http://r4ds.had.co.nz/data-visualisation.html
+- _Extra reference:_ https://ggplot2.tidyverse.org/reference/
+
+### Assignment
+1. Produce a graphic that visualizes a key element of your data from the Week 4 assignment.
+2. Produce a graphic that visualizes a summarized component of your data from the Week 5 assignment.
+
+## Week 7 - Publication Quality Figures
+
+### Readings
+- https://swcarpentry.github.io/visualization-novice/
+
+### Assignment
+1. Revise your graphics from last week to have a theme layer and other elements of a pub quality figure.
+2. Produce a graphic with a `facet()` layer based on some grouped element of your data.
