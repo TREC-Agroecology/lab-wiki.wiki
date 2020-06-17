@@ -114,3 +114,57 @@ data <- read_csv("your_data_file.csv")
 ### Assignment
 1. Revise your graphics from last week to have a theme layer and other elements of a pub quality figure.
 2. Produce a graphic with a `facet()` layer based on some grouped element of your data.
+
+## Week 8 - Statistics
+
+### Readings
+- ANOVA (`aov()`)
+   - https://www.statmethods.net/stats/anova.html
+   - https://www.r-bloggers.com/r-tutorial-series-two-way-anova-with-interactions-and-simple-main-effects/
+   - http://www.r-tutor.com/category/r-functions/aov
+- Linear Regression (`lm()`)
+   - https://www.statmethods.net/stats/regression.html
+   - https://www.r-bloggers.com/r-tutorial-series-simple-linear-regression/
+   - http://www.r-tutor.com/elementary-statistics/simple-linear-regression
+
+### Assignment
+1. Complete a ANOVA test with a selection of your data. Show the results table in your code output. _BONUS: Conduct post-hoc test using the `agricolae` package `HSD.test()` (https://www.rdocumentation.org/packages/agricolae/versions/1.3-3/topics/HSD.test)_
+2. Complete a linear regression with a selection of your data. Show the model coeeficients and r^2 in your code output.
+
+## Week 9 - Revisit Analysis Plan
+
+### Readings
+- None.
+
+### Assignment
+1. Revisit your analysis plan. It should include a description of the analysis that you'd like to complete for your course project. Make sure this plan is well defined and complete.
+2. Consider your analysis plan as it relates to the programming required to complete the task. List each of the steps as comments (e.g., `## Upload code`) in a new r script file. Break down your analysis plan in as many small pieces as possible.
+
+## Week 10 - Advanced Programming
+
+### Readings
+- http://swcarpentry.github.io/r-novice-inflammation/02-func-R/
+- http://swcarpentry.github.io/r-novice-inflammation/03-loops-R/
+- http://swcarpentry.github.io/r-novice-inflammation/04-cond/
+
+### Assignment
+1. Write a function with a piece of code in your analysis that is used multiple times.
+2. Loop over a repeated procedure.
+3. Write an `if` statement to complete a task including a conditional.
+
+## Week 11 - Style Guide
+
+### Readings
+- http://r-pkgs.had.co.nz/style.html
+
+### Assignment
+1. Review your completed code and revise to good style.
+
+## Week 12 - Project Report and Course Assessment
+
+### Readings
+- None
+
+### Assignment
+1. Complete your project as per your analysis plan.
+2. Include a paragraph on your learning and feedback for future students.
