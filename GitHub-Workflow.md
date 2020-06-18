@@ -13,7 +13,7 @@
 
 Fork `Danielcalza/introducing-agroecology` from `TREC-Agroecology/introducing-agroecology`
 
-Open 'Command Prompt', 'Git bash', or 'Terminal'
+Open 'Git bash' (Windows: https://gitforwindows.org/), or 'Terminal' (MacOS)
 
 Navigate to your desired repo location
 ```
