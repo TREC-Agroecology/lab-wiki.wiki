@@ -56,7 +56,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 - Project removal: Inform the farm supervisor when field projects are finished to allow scheduling of the removal process.
 
 
-Once complete - Send SOP to Jose.
+# Once complete - Send SOP to Jose [Field Manager].
 
 
 # Checklist: 
