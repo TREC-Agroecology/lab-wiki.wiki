@@ -1,7 +1,7 @@
 The following questions should be answered once an experiment or research project is in the process of or has been proposed.
 Please be as detailed as possible in the responses and add any missing or particular information.
 
-## Project information:
+# Project information:
 • Projected Start Date-
 • Projected End Date-
 • Projected Planting Date-
@@ -11,7 +11,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 • Crop(s)-
 • Project Manager-
 
-## Land Preparation:
+# Land Preparation:
 • Describe below the land preparation needs (e.g., mowing, moldboard plow, disc and level the field, form raised beds, drilling holes etc.).
 •
 • Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
