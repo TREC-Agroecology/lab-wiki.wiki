@@ -21,12 +21,15 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 
 - [Agroecology Reading List](https://github.com/TREC-Agroecology/lab-wiki/wiki/Reading-List)
 
+### Research Projects and Experiments 
+
+- [Field SOP](     )
+
 ### Computational Biology Materials
 
 - [Data Carpentry for Agroecologists Wiki](https://github.com/TREC-Agroecology/lab-wiki/wiki/Data-Carpentry-for-Agroecologists)
 - [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/)
 - [Statistics References](https://github.com/TREC-Agroecology/lab-wiki/wiki/Statistics-Readings)
-
 
 ### Lab Meeting Schedules
 
