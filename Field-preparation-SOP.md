@@ -17,21 +17,6 @@ Please be as detailed as possible in the responses and add any missing or partic
 
 - Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
 
-
-# Irrigation: 
-- Drip Tape, describe below the drip tape layout and specs (e.g., drip placement, emitter spacing, flow-rate GPM/100 ft., etc.).
- 
-- Solid set (overhead irrigation).
- 
-- Irrigation Schedule, describe below the amounts, frequency and intervals (e.g., days per week, times per day, min per day, etc.).
-
-
-# Applications:
-- Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).
-           
-- Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
- 
-                     
 # Planting:
 - Number of Rows and Length
 
@@ -48,7 +33,20 @@ Please be as detailed as possible in the responses and add any missing or partic
 - Describe Experiment
                        
 - Full diagram of field layout design w/ randomization 
-   
+
+
+# Irrigation: 
+- Drip Tape, describe below the drip tape layout and specs (e.g., drip placement, emitter spacing, flow-rate GPM/100 ft., etc.).
+ 
+- Solid set (overhead irrigation).
+ 
+- Irrigation Schedule, describe below the amounts, frequency and intervals (e.g., days per week, times per day, min per day, etc.).
+
+
+# Applications:
+- Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).
+           
+- Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
        
 # Project Maintenance:
 - Harvesting and Grading: The field staff will assist only when available. Submit a work order in advance for the proposed harvesting period.
