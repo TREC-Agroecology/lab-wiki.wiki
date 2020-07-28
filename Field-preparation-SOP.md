@@ -12,7 +12,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 - Crop(s)-
 - Project Manager-
 
-# Land Preparation:
+# Land Preparation: [Land Preparation form](https://trec.ifas.ufl.edu/forms/plastic-culture-field-project-request/)
 - Describe below the land preparation needs (e.g., mowing, moldboard plow, disc and level the field, form raised beds, drilling holes etc.).
 
 - Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
@@ -43,7 +43,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 - Irrigation Schedule, describe below the amounts, frequency and intervals (e.g., days per week, times per day, min per day, etc.).
 
 
-# Applications:
+# Applications: 
 - Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).
            
 - Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
