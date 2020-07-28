@@ -66,6 +66,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 - Plastic mulch purchased
 - Irrigation materials purchased
 - Miscellaneous, i.e., envelopes for seeds, etc. purchased
+- Review weather patterns for weeks prior to and during deployment
 
  
 
