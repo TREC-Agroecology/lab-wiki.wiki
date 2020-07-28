@@ -2,17 +2,18 @@ The following questions should be answered once an experiment or research projec
 Please be as detailed as possible in the responses and add any missing or particular information.
 
 # Project information:
-
 - Projected Start Date-
 - Projected End Date-
 - Projected Planting Date-
-- Preferred block-       
-- Section-
-- Area/Acres requested-
 - Crop(s)-
 - Project Manager-
 
-# Land Preparation: [Land Preparation form](https://trec.ifas.ufl.edu/forms/plastic-culture-field-project-request/)
+# Land Request: [Land Request Form](https://trec.ifas.ufl.edu/forms/land-request/)
+- Preferred block-       
+- Section-
+- Area/Acres requested-
+
+# Land Preparation: [Land Prep Form](https://trec.ifas.ufl.edu/forms/plastic-culture-field-project-request/)
 - Describe below the land preparation needs (e.g., mowing, moldboard plow, disc and level the field, form raised beds, drilling holes etc.).
 
 - Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
@@ -43,12 +44,12 @@ Please be as detailed as possible in the responses and add any missing or partic
 - Irrigation Schedule, describe below the amounts, frequency and intervals (e.g., days per week, times per day, min per day, etc.).
 
 
-# Applications: 
+# Applications: [Applications Form](https://trec.ifas.ufl.edu/forms/fertilizer-application-request/)
 - Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).
            
 - Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
        
-# Project Maintenance:
+# Project Maintenance: [Field Work Form](https://trec.ifas.ufl.edu/forms/-field-work-request/)
 - Harvesting and Grading: The field staff will assist only when available. Submit a work order in advance for the proposed harvesting period.
           
 - Project removal: Inform the farm supervisor when field projects are finished to allow scheduling of the removal process.
