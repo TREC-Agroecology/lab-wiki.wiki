@@ -54,6 +54,11 @@ Please be as detailed as possible in the responses and add any missing or partic
           
 - Project removal: Inform the farm supervisor when field projects are finished to allow scheduling of the removal process.
 
+# Data Collection & Sampling
+- Data collection, describe below the type of data to be collected and the timings (e.g., 1-week emergence, plant heights, flowering, etc.).
+
+- Sampling, describe below the type of sampling needed and the timings (e.g., Soil for SOM, biomass for nutrients, PAR light meter, etc.).
+
 
 # Once complete - Send SOP to Jose [Field Manager].
 
