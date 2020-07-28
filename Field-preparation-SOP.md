@@ -2,6 +2,7 @@ The following questions should be answered once an experiment or research projec
 Please be as detailed as possible in the responses and add any missing or particular information.
 
 # Project information:
+
 • Projected Start Date-
 • Projected End Date-
 • Projected Planting Date-
@@ -17,7 +18,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 • Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
 •
 
-##Irrigation: 
+# Irrigation: 
 • Drip Tape, describe below the drip tape layout and specs (e.g., drip placement, emitter spacing, flow-rate GPM/100 ft., etc.).
 • 
 • Solid set (overhead irrigation).
@@ -25,13 +26,13 @@ Please be as detailed as possible in the responses and add any missing or partic
 • Irrigation Schedule, describe below the amounts, frequency and intervals (e.g., days per week, times per day, min per day, etc.).
 •
 
-##Applications:
+# Applications:
 • Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).
 •           
 • Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
 • 
                      
-##Planting: List below the planting instructions.
+# Planting: List below the planting instructions.
 • Number of Rows and Length
 •
 • In Row spacing
@@ -49,7 +50,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 • Full diagram of field layout design w/ randomization 
 •   
        
-## Project Maintenance:
+# Project Maintenance:
 • Harvesting and Grading: The field staff will assist only when available. Submit a work order in advance for the proposed harvesting period.
 •          
 • Project removal: Inform the farm supervisor when field projects are finished to allow scheduling of the removal process.
@@ -58,7 +59,7 @@ Please be as detailed as possible in the responses and add any missing or partic
 Once complete - Send SOP to Jose.
 
 
-## Checklist:
+# Checklist:
 Land Request
 UFarm
 Fertilizer purchased
