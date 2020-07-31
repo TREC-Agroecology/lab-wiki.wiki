@@ -1,6 +1,7 @@
 # Field preparation, Stand Operating Procedures [SOP]
 
 -The following questions should be answered once an experiment or research project is in the process of or has been proposed.
+
 -Please be as detailed as possible in the responses and add any missing or particular information.
 
 # Project information:
