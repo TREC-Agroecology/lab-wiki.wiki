@@ -19,7 +19,7 @@
 - Area/Acres requested-
 - Greenhouse -
 
-# Land Preparation: [Plastic Culture](https://trec.ifas.ufl.edu/forms/plastic-culture-field-project-request/),[Row Crop](https://trec.ifas.ufl.edu/forms/trec--row-crop-field-project-request/), [Fruit Crop](https://trec.ifas.ufl.edu/forms/fruit-crops-field-project-request/)
+# Land Preparation: [Plastic Culture](https://trec.ifas.ufl.edu/forms/plastic-culture-field-project-request/), [Row Crop](https://trec.ifas.ufl.edu/forms/trec--row-crop-field-project-request/), [Fruit Crop](https://trec.ifas.ufl.edu/forms/fruit-crops-field-project-request/)
 - Describe below the land preparation needs (e.g., mowing, moldboard plow, disc and level the field, form raised beds, drilling holes etc.).
 
 - Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
@@ -65,13 +65,19 @@
 
 - Sampling, describe below the type of sampling needed and the timings (e.g., Soil for SOM, biomass for nutrients, PAR light meter, etc.).
 
+# Equipment Request: [Equpiment Request](   )
+- Date of request - 
+- Type of equipment - 
+- Activity - 
+
 
 # Once complete - Send SOP to Jose [Field Manager].
 
 
 # Checklist: 
-- Land Request
+- Land request
 - UFarm
+- Equipment request
 - Fertilizer purchased
 - Seeds purchased
 - Flags, paint, etc. purchased
