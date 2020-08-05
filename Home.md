@@ -9,6 +9,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Lab SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Operations)
    - [Markdown Syntax](https://daringfireball.net/projects/markdown/basics)
    - [GitHub Workflow](https://github.com/TREC-Agroecology/lab-wiki/wiki/GitHub-Workflow)
+   - [Hurricane Preparedness](https://github.com/TREC-Agroecology/lab-wiki/wiki/Hurricane-Preparedness-for-Lab) 
 
 - [Code of Conduct](https://github.com/TREC-Agroecology/lab-wiki/wiki/code-of-conduct)
 - [Authorship Guidelines](https://github.com/TREC-Agroecology/lab-wiki/wiki/Authorship-Guidelines)
@@ -17,7 +18,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - Student References
     - [Student awards / Travel Grants / UF Fellowships and Scholarships](https://cals.ufl.edu/current-students/student-awards/gr-awards/)
 
-- [Hurricane Preparedness for Lab](https://github.com/TREC-Agroecology/lab-wiki/wiki/Hurricane-Preparedness-for-Lab) 
+
 
 ### Agroecology Materials
 
