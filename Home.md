@@ -27,7 +27,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 ### Research Projects, Experiments, and Equipment
 
 - [Field Preparation SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Field-preparation-%5BSOP%5D)
-- [Lab Equipment SOP](         )
+- [Lab Equipment SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Equipment-SOP/_edit)
 
 ### Computational Biology Materials
 
