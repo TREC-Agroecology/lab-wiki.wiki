@@ -1,5 +1,4 @@
-Apogee. MC-100. SPAD/CCI meter.
-_
+## Apogee. MC-100. SPAD/CCI meter.
 # Operation and Mesurement 
 - Information is taken from the owner's manual. Recommended reading the full manual. 
 - If not turning on check battery. Only use Standard `9 Volt DC alkaline` battery. Battery should always be removed when storing. 
@@ -21,9 +20,8 @@ test type selected. If the data file already holds existing data, the following 
 overwrite the existing data in the data file or `Append` to add the next set of measurements to the existing data file.
 Select `Cancel` to close the menu and start over.
 
-_
-Apogee. MQ-306. Quantum Flux. 
-_
+
+## Apogee. MQ-306. Quantum Flux. 
 # Operation and Mesurement 
 - Information is taken from the owner's manual. Recommended reading the full manual. 
 - If not turning on check battery. Only use `CR2320` battery. The positive side (designated by a “+” sign) should be facing out from the meter circuit board.
