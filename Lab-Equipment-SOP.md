@@ -1,5 +1,5 @@
-## Apogee. MC-100. SPAD/CCI meter.
-# Operation and Mesurement 
+# Apogee. MC-100. SPAD/CCI meter.
+## Operation and Mesurement 
 - Information is taken from the owner's manual. Recommended reading the full manual. 
 - If not turning on check battery. Only use Standard `9 Volt DC alkaline` battery. Battery should always be removed when storing. 
 - The operational buttons consist of three menu selection keys and four arrow keys to make adjustments to menu
@@ -21,8 +21,8 @@ overwrite the existing data in the data file or `Append` to add the next set of 
 Select `Cancel` to close the menu and start over.
 
 
-## Apogee. MQ-306. Quantum Flux. 
-# Operation and Mesurement 
+# Apogee. MQ-306. Quantum Flux. 
+## Operation and Mesurement 
 - Information is taken from the owner's manual. Recommended reading the full manual. 
 - If not turning on check battery. Only use `CR2320` battery. The positive side (designated by a “+” sign) should be facing out from the meter circuit board.
 - Press the power button to activate the LCD display. After two minutes of non-activity, the meter will revert to sleep mode and the display will shut off to conserve battery life.
@@ -37,7 +37,7 @@ Select `Cancel` to close the menu and start over.
 - Review/Download Data: Each of the logged measurements in either `SMP`L or `LOG` mode can be reviewed on the LCD display by pressing the up/down buttons. To exit and return to the real-time readings, press the sample button. Note that the integrated daily total values are not accessible through the LCD and can only be viewed by downloading to a computer.
 
 _
-# Acronyms 
+## Acronyms 
 - `PAR` measures the number of moles of photons emitted between 400 nm and 700 nm. 
 - `PAR` is Photosynthetically Active Radiation.
 - `PPFD` is the density, i.e. moles per square-meter per second.
