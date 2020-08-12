@@ -1,6 +1,7 @@
 # Apogee. MC-100. SPAD/CCI meter.
+- Information is taken from the [owner's manual](https://www.apogeeinstruments.com/content/MC-100-manual.pdf)
 ## Operation and Mesurement 
-- Information is taken from the owner's manual. Recommended reading the full manual. 
+- This is a condensed version of the manual for quick reference. 
 - If not turning on check battery. Only use Standard `9 Volt DC alkaline` battery. Battery should always be removed when storing. 
 - The operational buttons consist of three menu selection keys and four arrow keys to make adjustments to menu
 functions.
@@ -21,9 +22,10 @@ overwrite the existing data in the data file or `Append` to add the next set of 
 Select `Cancel` to close the menu and start over.
 
 
-# Apogee. MQ-306. Quantum Flux. 
+# Apogee. MQ-306. Quantum Flux.
+- Information is taken from the [owner's manual](https://www.apogeeinstruments.com/content/MQ-100-200-300-manual.pdf) 
 ## Operation and Mesurement 
-- Information is taken from the owner's manual. Recommended reading the full manual. 
+- This is a condensed version of the manual for quick reference.   
 - If not turning on check battery. Only use `CR2320` battery. The positive side (designated by a “+” sign) should be facing out from the meter circuit board.
 - Press the power button to activate the LCD display. After two minutes of non-activity, the meter will revert to sleep mode and the display will shut off to conserve battery life.
 - Press the mode button to access the main menu, where the appropriate calibration (sunlight or electric light) and manual or automatic logging are selected, and where the meter can be reset.
@@ -46,6 +48,8 @@ _
 - `CCI` is Chlorophyll Content Index. 
 - `CCI` calculates a ratio between transmission of radiation at 931 nm divided by transmission of radiation at 653 nm.
 - `SPAD` is Soil Plant Analysis Development. 
+
+
 
 
 
