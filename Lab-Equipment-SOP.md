@@ -36,7 +36,6 @@ Select `Cancel` to close the menu and start over.
 - Reset: To reset the meter, in either `SMPL` or `LOG` mode, push the mode button three (3) times (`RUN` should be blinking), then while pressing the down button, press the `Mode` button once. This will erase all of the saved measurements in memory, but only for the selected mode. That is, performing a reset when in `SMPL` mode will only erase the manual measurements and performing a reset when in `LOG` mode will only erase the automatic measurements.
 - Review/Download Data: Each of the logged measurements in either `SMP`L or `LOG` mode can be reviewed on the LCD display by pressing the up/down buttons. To exit and return to the real-time readings, press the sample button. Note that the integrated daily total values are not accessible through the LCD and can only be viewed by downloading to a computer.
 
-_
 ## Acronyms 
 - `PAR` measures the number of moles of photons emitted between 400 nm and 700 nm. 
 - `PAR` is Photosynthetically Active Radiation.
@@ -56,8 +55,7 @@ _
 - `CAL`: Allows calibration for Ion, pH, mV or Temperature, or to abort calibration and return to measure without confirming a value.
 - `HOLD`: Freezes the measured reading for easy viewing.
 - `ENTER`: Confirms calibration value. 
-
-
+_
 - Condition the pH electrode before use or if it has not been in use for a long time by soaking it into a container filled with pH 4 buffer solution for at least one (1) hour and rinse before use.
 - Calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
 - Dip the pH electrode and temperature probe into the solution. Swirl gently and wait for reading to stabilize (approx. 30 seconds depending on your electrode condition).
@@ -65,9 +63,8 @@ _
 - If needed, press `CAL` to abort calibration and resume measurement.
 - Allow reading to stabilize if necessary. Press `ENTER` key to confirm calibration. `CO` displays momentarily before reverting to pH measurement mode.
 - For highest accuracy, perform a multiple-point calibration. Repeat step 1 with additional pH buffer calibration standard solutions.
-- Always rinse the probes with clean water before and after each calibration/sample measurement to avoid cross-contamination 
-
-
+- Always rinse the probes with clean water before and after each calibration/sample measurement to avoid cross-contamination.
+_
 - The pH of the deionized (`DI`) water is taken before starting (~pH 7) as a baseline.
 - If in lab `DI` water in unreliable, obtain from store-bought gallon jugs.
 - Dip and stir the probe gently into an aqueous test sample, swirl gently and wait for the reading to stabilize. Note the reading. Freeze the displayed if desired.
