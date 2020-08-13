@@ -52,26 +52,27 @@ _
 ## Operation and Mesurement 
 - There are four (4) keys on its splashproof keypad. The common keys are `ON/OFF`, `HOLD/ENTER`, `CAL`, and `MODE`.
 - `ON/OFF`: Powers meter on and off. Meter starts up in the mode that you last switched off from.
-- `MODE/INC`: Selects measurement mode for Ion, mV, pH, and Temperature. Increment button for mV calibration. 
+- `MODE/INC`: Selects measurement mode for Ion, mV, pH, and Temperature. Increment button for mV calibration.
 - `CAL`: Allows calibration for Ion, pH, mV or Temperature, or to abort calibration and return to measure without confirming a value.
 - `HOLD`: Freezes the measured reading for easy viewing.
 - `ENTER`: Confirms calibration value. 
 
-- Condition the pH electrode before use or if it has not been in use for a long time by soaking it into a container filled with pH 4 buffer solution for at least one (1) hour and rinse before use. 
+
+- Condition the pH electrode before use or if it has not been in use for a long time by soaking it into a container filled with pH 4 buffer solution for at least one (1) hour and rinse before use.
 - Calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
-- Dip the pH electrode and temperature probe into the solution. Swirl gently and wait for reading to stabilize (approx. 30 seconds depending on your electrode condition). 
-- Press `CAL` to enter pH calibration mode. `CA` displays momentarily before the display flashes the current un-calibrated reading. 
-- If needed, press `CAL` to abort calibration and resume measurement. 
+- Dip the pH electrode and temperature probe into the solution. Swirl gently and wait for reading to stabilize (approx. 30 seconds depending on your electrode condition).
+- Press `CAL` to enter pH calibration mode. `CA` displays momentarily before the display flashes the current un-calibrated reading.
+- If needed, press `CAL` to abort calibration and resume measurement.
 - Allow reading to stabilize if necessary. Press `ENTER` key to confirm calibration. `CO` displays momentarily before reverting to pH measurement mode.
-- For highest accuracy, perform a multiple-point calibration. Repeat step 1 with additional pH buffer calibration standard solutions. 
+- For highest accuracy, perform a multiple-point calibration. Repeat step 1 with additional pH buffer calibration standard solutions.
 - Always rinse the probes with clean water before and after each calibration/sample measurement to avoid cross-contamination 
+
 
 - The pH of the deionized (`DI`) water is taken before starting (~pH 7) as a baseline.
 - If in lab `DI` water in unreliable, obtain from store-bought gallon jugs.
 - Dip and stir the probe gently into an aqueous test sample, swirl gently and wait for the reading to stabilize. Note the reading. Freeze the displayed if desired.
-- To freeze or hold your displayed reading momentarily, press `HOLD` key once. The LCD displays `HO` annunciator to indicate the `HOLD` function is activated. 
-
-- Batteries need to be removed for long term storage. 
+- To freeze or hold your displayed reading momentarily, press `HOLD` key once. The LCD displays `HO` annunciator to indicate the `HOLD` function is activated.
+- Batteries need to be removed for long term storage.
 - Replace the electrode storage solution periodically (3 mol KCL).
 
 
