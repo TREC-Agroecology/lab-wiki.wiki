@@ -70,7 +70,8 @@ _
 - Dip and stir the probe gently into an aqueous test sample, swirl gently and wait for the reading to stabilize. Note the reading. Freeze the displayed if desired.
 - To freeze or hold your displayed reading momentarily, press `HOLD` key once. The LCD displays `HO` annunciator to indicate the `HOLD` function is activated.
 - Batteries need to be removed for long term storage.
-- Replace the electrode storage solution periodically (3 mol KCL).
+- Replace the electrode storage solution periodically (3 mol [KCL] Potassium chloride ).
+- Once finished probe must be cleaned and submerged in storage solution when not in use.
 
 
 
