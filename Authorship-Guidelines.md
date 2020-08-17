@@ -13,7 +13,7 @@ Here are some guidelines to help define authorship for articles of writing devel
 
 - Formal writing often has many authors. A discussion regarding intended authorship should occur early in the process.
 - Each author should have participated sufficiently in the work to take public responsibility for its content. 
-- All co-authors should have been directly involved in all three of the following:
+- All co-authors should have maintained appropriate participation and responsiveness throughout the writing process and have been directly involved in all three of the following:
    - planning and contribution to some component (conception, design, conduct, analysis, or interpretation) of the work which led to the paper or interpreting at least a portion of the results;
    - writing a draft of the article or revising it for intellectual content; and
    - final approval of the version to be published.  All authors should review and approve the manuscript before it is submitted for publication, at least as it pertains to their roles in the project.
