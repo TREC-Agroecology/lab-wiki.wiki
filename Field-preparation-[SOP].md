@@ -54,6 +54,8 @@
 - Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).
            
 - Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
+
+- As part of the Worker Protection Standard (WPS) - Review the: Training Workers and Handlers under the 2016 Revision Requirements, by Frederick M. Fishel. Found in the `Unit drive` > `TREC Pesticide Use information` > `WPS information` 
        
 # Project Maintenance: [Field Work Form](https://trec.ifas.ufl.edu/forms/-field-work-request/)
 - Harvesting and Grading: The field staff will assist only when available. Submit a work order in advance for the proposed harvesting period.
