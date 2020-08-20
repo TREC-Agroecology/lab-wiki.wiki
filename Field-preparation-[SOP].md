@@ -73,4 +73,5 @@
 - Activity - 
 
 
-# Once complete - Send SOP to Jose [Field Manager] and fill out any linking forms pertaining to the specific project.
+# Once complete - Send SOP to Jose [Field Manager].
+- Fill out any linking forms pertaining to the specific project.
