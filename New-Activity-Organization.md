@@ -7,33 +7,33 @@
 -Please be as detailed as possible in the responses and add any missing or particular information.
 
 ## Project information:
-Project Objectives -
-Project Description -
-Field Design -
-Field Diagrams -  
-Projected Start Date-
-Projected End Date-
-Project Manager(s)-
+- Project Objectives -
+- Project Description -
+- Field Design -
+- Field Diagrams -  
+- Projected Start Date-
+- Projected End Date-
+- Project Manager(s)-
 
 Projected Planting Date-
-Crop(s)-
-Irrigation - 
-Applications - 
-Planting methods -
+- Crop(s)-
+- Irrigation - 
+- Applications - 
+- Planting methods -
 
 
 
 
 - Use the following checklist to ensure that everything needed to start a project has been planned and accounted for. 
 
-Checklist:
-Land request
-UFarm
-Equipment request
-Fertilizer, herbicide, etc. purchased
-Seeds purchased
-Flags, paint, etc. purchased
-Plastic mulch purchased
-Irrigation materials purchased
-Miscellaneous, i.e., envelopes for seeds, flags, paint, etc. purchased
-Review weather patterns for weeks before and during deployment
+## Checklist:
+[] Land request
+[] UFarm
+[] Equipment request
+[] Fertilizer, herbicide, etc. purchased
+[] Seeds purchased
+[] Flags, paint, etc. purchased
+[] Plastic mulch purchased
+[] Irrigation materials purchased
+[] Miscellaneous, i.e., envelopes for seeds, flags, paint, etc. purchased
+[] Review weather patterns for weeks before and during deployment
