@@ -1,0 +1,39 @@
+# New Activity Organization
+
+-This information is for lab use to organize around a new activity and is a precurse to the Field SOP. 
+
+-The following questions should be answered once an experiment or research project is in the process of or has been proposed.
+
+-Please be as detailed as possible in the responses and add any missing or particular information.
+
+## Project information:
+Project Objectives -
+Project Description -
+Field Design -
+Field Diagrams -  
+Projected Start Date-
+Projected End Date-
+Project Manager(s)-
+
+Projected Planting Date-
+Crop(s)-
+Irrigation - 
+Applications - 
+Planting methods -
+
+
+
+
+- Use the following checklist to ensure that everything needed to start a project has been planned and accounted for. 
+
+Checklist:
+Land request
+UFarm
+Equipment request
+Fertilizer, herbicide, etc. purchased
+Seeds purchased
+Flags, paint, etc. purchased
+Plastic mulch purchased
+Irrigation materials purchased
+Miscellaneous, i.e., envelopes for seeds, flags, paint, etc. purchased
+Review weather patterns for weeks before and during deployment
