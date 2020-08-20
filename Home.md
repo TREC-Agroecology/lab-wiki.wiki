@@ -20,7 +20,8 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Lab Operations](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Operations)
    - [Markdown Syntax](https://daringfireball.net/projects/markdown/basics)
    - [GitHub Workflow](https://github.com/TREC-Agroecology/lab-wiki/wiki/GitHub-Workflow)
-   - [Hurricane Preparedness](https://github.com/TREC-Agroecology/lab-wiki/wiki/Hurricane-Preparedness-for-Lab) 
+   - [Hurricane Preparedness](https://github.com/TREC-Agroecology/lab-wiki/wiki/Hurricane-Preparedness-for-Lab)
+- [New Activity Organization](https://github.com/TREC-Agroecology/lab-wiki/wiki/New-Activity-Organization) 
 - [Field Preparation](https://github.com/TREC-Agroecology/lab-wiki/wiki/Field-preparation-%5BSOP%5D)
 - [Lab Equipment](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Equipment-SOP)
 
