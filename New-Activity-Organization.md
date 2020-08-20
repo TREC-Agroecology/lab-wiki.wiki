@@ -19,6 +19,8 @@
 - Irrigation - 
 - Applications - 
 - Planting methods -
+- Data Collection & Sampling - 
+- Project Maintenance - 
 
 
 
