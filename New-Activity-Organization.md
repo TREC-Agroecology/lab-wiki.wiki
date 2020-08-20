@@ -27,13 +27,13 @@ Projected Planting Date-
 - Use the following checklist to ensure that everything needed to start a project has been planned and accounted for. 
 
 ## Checklist:
--[] Land request
--[] UFarm
--[] Equipment request
--[] Fertilizer, herbicide, etc. purchased
--[] Seeds purchased
--[] Flags, paint, etc. purchased
--[] Plastic mulch purchased
--[] Irrigation materials purchased
--[] Miscellaneous, i.e., envelopes for seeds, flags, paint, etc. purchased
--[] Review weather patterns for weeks before and during deployment
+- [] Land request
+- [] UFarm
+- [] Equipment request
+- [] Fertilizer, herbicide, etc. purchased
+- [] Seeds purchased
+- [] Flags, paint, etc. purchased
+- [] Plastic mulch purchased
+- [] Irrigation materials purchased
+- [] Miscellaneous, i.e., envelopes for seeds, flags, paint, etc. purchased
+- [] Review weather patterns for weeks before and during deployment
