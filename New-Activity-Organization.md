@@ -26,7 +26,7 @@
 
 
 ## Checklist:
-- Use the following checklist to ensure that everything needed to start a project has been planned and accounted for. 
+- Use the following checklist to ensure that everything needed to start a project has been planned for and accounted. 
 - [] Land request
 - [] UFarm
 - [] Equipment request
