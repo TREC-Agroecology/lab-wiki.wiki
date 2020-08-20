@@ -14,8 +14,7 @@
 - Projected Start Date-
 - Projected End Date-
 - Project Manager(s)-
-
-Projected Planting Date-
+- Projected Planting Date-
 - Crop(s)-
 - Irrigation - 
 - Applications - 
@@ -24,9 +23,8 @@ Projected Planting Date-
 
 
 
-- Use the following checklist to ensure that everything needed to start a project has been planned and accounted for. 
-
 ## Checklist:
+- Use the following checklist to ensure that everything needed to start a project has been planned and accounted for. 
 - [] Land request
 - [] UFarm
 - [] Equipment request
