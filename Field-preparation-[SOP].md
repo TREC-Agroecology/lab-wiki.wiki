@@ -74,20 +74,3 @@
 
 
 # Once complete - Send SOP to Jose [Field Manager].
-
-
-# Checklist: 
-- Land request
-- UFarm
-- Equipment request
-- Fertilizer purchased
-- Seeds purchased
-- Flags, paint, etc. purchased
-- Plastic mulch purchased
-- Irrigation materials purchased
-- Miscellaneous, i.e., envelopes for seeds, etc. purchased
-- Review weather patterns for weeks prior to and during deployment
-
- 
-
-
