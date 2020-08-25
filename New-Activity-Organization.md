@@ -6,6 +6,8 @@
 
 -Please be as detailed as possible in the responses and add any missing or particular information.
 
+- Note: All requests are subject to a first come first serve basis and can change to unforeseen circumstances. 
+
 ## Project information:
 - Project Objectives -
 - Project Description -
@@ -21,19 +23,20 @@
 - Planting methods -
 - Data Collection & Sampling - 
 - Project Maintenance - 
+- Equipment needed - 
 
 
 
 
 ## Checklist:
 - Use the following checklist to ensure that everything needed to start a project has been planned for and accounted. 
-- [] Land request
-- [] UFarm
-- [] Equipment request
-- [] Fertilizer, herbicide, etc. purchased
-- [] Seeds purchased
-- [] Flags, paint, etc. purchased
-- [] Plastic mulch purchased
-- [] Irrigation materials purchased
-- [] Miscellaneous, i.e., envelopes for seeds, bags for samples, etc. purchased
-- [] Review weather patterns for weeks before and during deployment
+- [ ] Land request
+- [ ] UFarm
+- [ ] Equipment request
+- [ ] Fertilizer, herbicide, etc. purchased
+- [ ] Seeds purchased
+- [ ] Flags, paint, etc. purchased
+- [ ] Plastic mulch purchased
+- [ ] Irrigation materials purchased
+- [ ] Miscellaneous, i.e., envelopes for seeds, bags for samples, etc. purchased
+- [ ] Review weather patterns for weeks before and during deployment
