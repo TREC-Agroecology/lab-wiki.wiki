@@ -1,10 +1,10 @@
 # New Activity Organization
 
--This information is for lab use to organize around a new activity and is a precurse to the [Field SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Field-preparation-SOP). 
+- This information is for lab use to organize around a new activity and is a precurse to the [Field SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Field-preparation-SOP). 
 
--The following questions should be answered once an experiment or research project is in the process of or has been proposed.
+- The following questions should be answered once an experiment or research project is in the process of or has been proposed.
 
--Please be as detailed as possible in the responses and add any missing or particular information.
+- Please be as detailed as possible in the responses and add any missing or particular information.
 
 - Note: All requests are subject to a first come first serve basis and can change to unforeseen circumstances. 
 
