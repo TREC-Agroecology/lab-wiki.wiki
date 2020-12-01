@@ -4,8 +4,6 @@
 
 -Please be as detailed as possible in the responses and add any missing or particular information.
 
-- Review linking forms and fill them accordingly, but maintain this copy for internal records and organization. 
-
 # Project information:
 - Project Objectives - 
 - Project Description - 
@@ -76,4 +74,6 @@
 
 
 # Once complete - Send SOP to Jose [Field Manager].
-- Fill out any linking forms pertaining to the specific project.
+- Review and fill out any linking forms pertaining to the specific project.
+- Maintain separate copies for internal records and organization. 
+
