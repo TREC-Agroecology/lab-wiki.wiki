@@ -4,6 +4,8 @@
 
 -Please be as detailed as possible in the responses and add any missing or particular information.
 
+- Review linking forms and fill them accordingly, but maintain this copy for internal records and organization. 
+
 # Project information:
 - Project Objectives - 
 - Project Description - 
