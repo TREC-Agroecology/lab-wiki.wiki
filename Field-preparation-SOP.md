@@ -27,21 +27,21 @@
 - Plastic mulch, list below the type of plastic that should be used (e.g., plastic-type: thickness in mls, black on black, black on white, metalized, etc.).
 
 # Planting:
-- Number of Rows and Length
+- Number of Rows and Length -
 
-- In Row spacing
+- In Row spacing -
           
-- Between Row spacing (buffers)
+- Between Row spacing (buffers) -
           
-- Transplants
+- Transplants -
           
-- Seeding (Direct, Broadcast, Incorporated, Drill, Earthway, etc.)
+- Seeding: (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) -
 
-- Rebar and String
+- Rebar and String -
 
-- Describe Experiment
+- Describe Experiment -
                        
-- Full diagram of field layout design w/ randomization 
+- Full diagram of field layout design w/ randomization -
 
 
 # Irrigation: 
@@ -64,7 +64,7 @@
           
 - Project removal: Inform the farm supervisor when field projects are finished to allow scheduling of the removal process.
 
-# Data Collection & Sampling
+# Data Collection & Sampling:
 - Data collection, describe below the type of data to be collected and the timings (e.g., 1-week emergence, plant heights, flowering, etc.).
 
 - Sampling, describe below the type of sampling needed and the timings (e.g., Soil for SOM, biomass for nutrients, PAR light meter, etc.).
