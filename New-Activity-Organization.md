@@ -34,9 +34,9 @@
 - [ ] UFarm
 - [ ] Equipment request
 - [ ] Fertilizer, herbicide, etc. purchased
-- [ ] Seeds purchased
+- [ ] Seeds/ plant materials purchased
 - [ ] Flags, paint, etc. purchased
 - [ ] Plastic mulch purchased
 - [ ] Irrigation materials purchased
-- [ ] Miscellaneous, i.e., envelopes for seeds, bags for samples, etc. purchased
+- [ ] Miscellaneous, i.e., envelopes for seeds, bags for soil samples, etc. purchased
 - [ ] Review weather patterns for weeks before and during deployment
