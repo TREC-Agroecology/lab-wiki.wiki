@@ -67,7 +67,7 @@
 
 - Sampling, describe below the type of sampling needed and the timings (e.g., Soil for SOM, biomass for nutrients, PAR light meter, etc.).
 
-# Equipment Request: [Equpiment Request](   )
+# Equipment Request: [Equipment Request](   )
 - Date of request - 
 - Type of equipment - 
 - Activity - 
