@@ -1,34 +1,11 @@
-# New Activity Organization
+# Setting up a New Activity in the Lab
 
-- This information is for lab use to organize around a new activity and is a precurse to the [Field SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Field-preparation-SOP). 
-
-- The following questions should be answered once an experiment or research project is in the process of or has been proposed.
-
-- Please be as detailed as possible in the responses and add any missing or particular information.
-
-- Note: All requests are subject to a first come first serve basis and can change to unforeseen circumstances. 
-
-## Project information:
-- Project Objectives -
-- Project Description -
-- Project Protocol -
-- Field Design -
-- Field Diagrams -  
-- Projected Start Date-
-- Projected End Date-
-- Project Manager(s)-
-- Projected Planting Date-
-- Crop(s)-
-- Irrigation - 
-- Applications - 
-- Planting methods -
-- Data Collection & Sampling - 
-- Project Maintenance - 
-- Equipment needed - 
-- Field crew assistance - 
-
-
-
+1. Define a new experiment or research project that requires preparation to complete. *Note: All new activities should get planned.*
+2. Identify the lab GitHub repository for the activity or make a new one.
+3. Copy the template content from [Project Preparation SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Field-preparation-SOP) to a new page on the repository wiki.
+4. Add an issue to the repository including the [Project Checklist] and tagging participating members of the lab.
+5. Be as detailed as possible with the information.
+6. Provide the information to lab and field management as early as possible.
 
 ## Checklist:
 - Use the following checklist to ensure that everything needed to start a project has been planned for and accounted. 
