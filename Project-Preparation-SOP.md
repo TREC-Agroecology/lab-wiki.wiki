@@ -1,8 +1,7 @@
 - The following questions should be answered once an experiment or research project is in the process of or has been proposed.
 - Add this template to a wiki page on the project repository as per [New Activity Organization](https://github.com/TREC-Agroecology/lab-wiki/wiki/New-Activity-Organization)
 
-## Project Information Overview:
-
+## Project Information Overview
 - Project Objectives -
 - Project Description -
 - Project Protocol -
@@ -21,19 +20,18 @@
 - Equipment needed - 
 - Field crew assistance - 
 
-## Land Request: 
-
+## Land Request
 - Preferred block-       
 - Section-
 - Area/Acres requested-
 - Greenhouse -
 
+#### To Do
 - [ ] Complete [TREC Land Request](https://trec.ifas.ufl.edu/forms/land-request/)
 - [ ] Complete [TREC Greenhouse Request](https://trec.ifas.ufl.edu/forms/greenhouse-space-request/)
 - [ ] Request faculty sponsor to complete UFarm request.
 
-## Land Preparation: 
-
+## Land Preparation
 - Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 - Row Length -
 - In-Row Spacing
@@ -46,45 +44,72 @@
 - Full image of field layout, design, and plot arrangement -
 - Date to complete land preparation -
 
+#### To Do
 - [ ] Complete TREC field preparation request
    - [Row Crop](https://trec.ifas.ufl.edu/forms/trec--row-crop-field-project-request/) 
    - [Plastic Culture](https://trec.ifas.ufl.edu/forms/plastic-culture-field-project-request/)
    - [Fruit Crop](https://trec.ifas.ufl.edu/forms/fruit-crops-field-project-request/)
 
-## Irrigation:
-
+## Irrigation
 - Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) -
 - Solid set? (overhead irrigation, microsprinkler) -
 - Irrigation Timing (frequency and trigger) - 
 - Irrigation Amount (per application) -
 
+#### To Do
 - [ ] Complete [TREC field work request](https://trec.ifas.ufl.edu/forms/-field-work-request/) for irrigation.
 
-## Chemical Applications:
-- Fertilizer, describe below the fertilizer, NPK, rate per acre, and application method and frequency (e.g., banded on top of the bed, soil incorporation, etc.).           
-- Pesticide, list below the product name, method of application, and rate per acre (e.g., pre-plant broadcast incorporated, shank or drip applied, etc.).
+## Fertilizer Application
+- Label Name - 
+- Analysis rates (NPK, etc.) -
+- Application rate per acre - 
+- Application method (banded on top of the bed, soil incorporation, etc.) -
+- Application timing and frequency -
+- Lab or field personnel 
 
-- [ ] [Fertilizer](https://trec.ifas.ufl.edu/forms/fertilizer-application-request/), [Pesticide](https://trec.ifas.ufl.edu/forms/pesticide-application-request/)
+#### To Do
+- [ ] [Fertilizer request form](https://trec.ifas.ufl.edu/forms/fertilizer-application-request/)
 
-- As part of the Worker Protection Standard (WPS) - Review the: Training Workers and Handlers under the 2016 Revision Requirements, by Frederick M. Fishel. Found in the `Unit drive` > `TREC Pesticide Use information` > `WPS information` 
+## Pesticide Application
+   - Label Name - 
+   - Active ingredient(s) and concentration -
+   - Application rate per acre - 
+   - Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+   - Application timing and frequency -
+   - Lab or field personnel
+
+#### To Do
+- [ ] Worker Protection Standard Training
+   - Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel. 
+   - Found in the TREC network `Unit drive` > `TREC Pesticide Use information` > `WPS information`
+- [ ] [Pesticide request form](https://trec.ifas.ufl.edu/forms/pesticide-application-request/)
        
-# Project Maintenance: [Field Work Form](https://trec.ifas.ufl.edu/forms/-field-work-request/)
-- Harvesting and Grading: The field staff will assist only when available. Submit a work order in advance for the proposed harvesting period.
-          
-- Project removal: Inform the farm supervisor when field projects are finished to allow scheduling of the removal process.
+## Project Maintenance Events
+- Research treatment application -
+- Weeding -
+- Scouting -
+- Sampling -
+- Harvesting and Sampling -
+- Project removal-
 
-# Data Collection & Sampling:
-- Data collection, describe below the type of data to be collected and the timings (e.g., 1-week emergence, plant heights, flowering, etc.).
+#### To Do
+- [ ] Equipment Request
+- [ ] Complete [TREC field work request](https://trec.ifas.ufl.edu/forms/-field-work-request/) well ahead of maintenance events.
 
-- Sampling, describe below the type of sampling needed and the timings (e.g., Soil for SOM, biomass for nutrients, PAR light meter, etc.).
+## Data Collection & Sampling
+- Database
+   - Data type -
+   - Data storage -
+   - Metadata -
+- Data collection
+   - Protocols -
+   - Timing - 
+   - Logistics
+- Sample processing and analysis
+   - Protocols -
+   - Timing -
+   - Logistics -
 
-# Equipment Request: [Equipment Request](   )
-- Date of request - 
-- Type of equipment - 
-- Activity - 
-
-
-# Once complete - Send SOP to Jose [Field Manager].
-- Review and fill out any linking forms pertaining to the specific project.
-- Maintain separate copies for internal records and organization. 
-
+## Contingencies
+- What important decisions are next to be made or remain a challenge?
+- What could possibly go wrong?
