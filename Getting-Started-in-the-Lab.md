@@ -12,16 +12,22 @@ T:\Unit\Administrative\HOW TO's\New Hire_Visitor  Orientation 8 20 18
    - Training navigation
       - my.ufl.edu > main menu > my self service > trainings and development > my trainings > search by training code
    - Required Trainings
-      - UF_OOC101v_OLT – Compliance:  A Collaboration for Success!
-      - UF_GET803v_OLT – Maintaining a Safe & Respectful Campus
-      - EHS809A - Hazardous Waste Off-Campus
-      - EHS819 - Heat Stress
-      - EHS820 - Tractor Safety 
-      - EHS838 - Hearing Conservation
-      - EHS842 - Respiratory Protection
-      - PST501 – Property 101
-      - UF_EHS862_OLT -  Lab Safety Actions & Reactions
-      - Golf Cart Safety: https://www.youtube.com/watch?v=DBxPTf2OVrc 
+      - RJE101 - Managing Bias
+ OOC101 – Compliance & Ethics: Doing Your Part for the Gator Good
+ GET803 – Maintaining a Safe & Respectful Campus
+ EHS809A - Hazardous Waste Off-Campus
+ EHS819 - Heat Stress
+ EHS838 – Hearing Conservation
+ Recycling at TREC https://www.youtube.com/watch?v=SQfp_l7aKdY#action=share
+ KOG_100 - At-Risk for Faculty & Staff Kognito Training
+ PST501 – Property 101
+ EHS842 – Respiratory Protection
+ EHS – Tractor Safety
+ EHS862 - New Researcher Overview of EHS (1.3)
+ PST975 - P-card Holders; PST077 - P-card Commodities; PST076 - P-cardTravel
+ PST280 - UF DocuSign Sender Training
+ PRV802 - FERPA Basics
+ PRV804 - Protecting Social Security Numbers & Identity Theft Prevention
 - Maria is great! Do what she says and you will be ok.
 
 ### TREC Agroecology Lab
