@@ -11,19 +11,19 @@ T:\Unit\Administrative\HOW TO's\New Hire_Visitor  Orientation 8 20 18
 - Prepare any materials and complete any trainings Maria asks of you. One form you will be given is a list of mandatory UF training sessions, which you will sign and return after completing the trainings.
    - Training navigation
       - my.ufl.edu > main menu > my self service > trainings and development > my trainings > search by training code
-   - Required Training 
-* RJE101 - Managing Bias
-* OOC101 - Compliance & Ethics: Doing Your Part for the Gator Good 
-* GET803 - Maintaining a Safe & Respectful Campus
-* EHS809A - Hazardous Waste Off-Campus
-* EHS819 - Heat Stress
-* Recycling at TREC http://www.youtube.com/watch?v=SQfp_l7aKdY&action=share
-* KOG_100 - At-Risk for Faculty & Staff Kognito Training 
-* PST501 - Property 101
+   - Reference List of Required Training (*Training requirements change frequently, so complete trainings as per TREC HR*)
+      - RJE101 - Managing Bias
+      - OOC101 - Compliance & Ethics: Doing Your Part for the Gator Good 
+      - GET803 - Maintaining a Safe & Respectful Campus
+      - EHS809A - Hazardous Waste Off-Campus
+      - EHS819 - Heat Stress
+      - Recycling at TREC http://www.youtube.com/watch?v=SQfp_l7aKdY&action=share
+      - KOG_100 - At-Risk for Faculty & Staff Kognito Training 
+      - PST501 - Property 101
 
 - Maria is great! Do what she says and you will be ok.
 
-### TREC Agroecology Lab
+### TREC Agroecology Lab Personnel and Graduate Students
 - [Sign up for GitHub](https://github.com/join?source=header-home)
 - Now that you are a lab member, you should request to be added to the lab's Github and the shared folder - this is where we manage and organize documents.
 - Send an email to Zack with your GitHub `username` to request access to the wiki. If you have never used Github before, follow the above link and sign up
