@@ -6,6 +6,7 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 
 - [Getting Started in the Lab](https://github.com/TREC-Agroecology/lab-wiki/wiki/Getting-Started-in-the-Lab) 
 - [Code of Conduct](https://github.com/TREC-Agroecology/lab-wiki/wiki/code-of-conduct)
+- [What to Wear](https://github.com/TREC-Agroecology/lab-wiki/wiki/How-should-I-prepare-my-wardrobe-to-work-at-TREC-Agroecology%3F)
 - [Authorship Guidelines](https://github.com/TREC-Agroecology/lab-wiki/wiki/Authorship-Guidelines)
 - [Personnel Evaluations](https://github.com/TREC-Agroecology/lab-wiki/wiki/Annual-Personal-Evaluations)
 
