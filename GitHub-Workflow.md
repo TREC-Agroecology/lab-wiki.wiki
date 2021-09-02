@@ -7,6 +7,8 @@
 
 - Pull request - https://help.github.com/en/articles/creating-a-pull-request
 
+- Token Authentication - https://gist.github.com/jonjack/bf295d4170edeb00e96fb158f9b1ba3c
+
 
 ## Setting up your repo
 - _Example repo `Danielcalza/introducing-agroecology`_
@@ -55,7 +57,7 @@ Make local branch `my-work`
 git checkout -b my-work
 ```
 
-Make local changes, `add`, `commit`
+Make local changes, `git add <file_name>`, `git commit -m "<message>"`
 
 Push to `origin` from local branch
 ```
