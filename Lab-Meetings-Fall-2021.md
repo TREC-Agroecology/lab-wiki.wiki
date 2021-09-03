@@ -1,6 +1,6 @@
 9/2 - First meeting. Introductions and welcomes. Setting up topics for the semester. 
 
-9/16 - Daniel facilitates. Topic: Professional development. 
+9/16 - Daniel facilitates. Topic: Professional development. Focus: Communication.
 
 9/30 - 
 
