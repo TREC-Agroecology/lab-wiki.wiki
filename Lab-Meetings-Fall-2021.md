@@ -10,7 +10,7 @@ Semester theme: Professional development.
 
 10/28 - Tentitive: Tamara/ Maria
 
-11/18 - Daniel 
+11/18 - Daniel. Topic: Organization. 
 
 12/2 - Ajit
 
