@@ -4,7 +4,7 @@ Semester theme: Professional development.
 
 9/16 - Daniel. Topic: Communication, public speaking.
 
-9/30 - Ajit
+9/30 - Ajit. Topic: Anxiety, stress management.
 
 10/14 - Tentitive: Tamara/ Maria
 
