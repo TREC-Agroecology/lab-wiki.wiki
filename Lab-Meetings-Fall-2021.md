@@ -15,3 +15,6 @@ Semester theme: Professional development.
 12/2 - Ajit
 
 12/9 - Tamara/ Maria
+
+_
+Supporting documents are located: groups > Agronomy > LAB_AE > Lab-meetings > Fall2021
