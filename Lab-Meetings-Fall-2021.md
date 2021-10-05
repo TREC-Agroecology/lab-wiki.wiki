@@ -6,9 +6,9 @@ Semester theme: Professional development.
 
 9/30 - Ajit. Topic: Anxiety, stress management.
 
-10/14 - Tentitive: Tamara/ Maria
+10/14 - Tamara. Topic: Career Exploration in Extension featuring Vanessa E. Campoverde 
 
-10/28 - Tentitive: Tamara/ Maria
+10/28 - Maria
 
 11/18 - Daniel. Topic: Organization, time management. 
 
