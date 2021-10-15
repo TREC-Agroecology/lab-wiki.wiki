@@ -155,7 +155,7 @@ data <- read_csv("your_data_file.csv")
 ## Week 11 - Style Guide
 
 ### Readings
-- http://r-pkgs.had.co.nz/style.html
+- http://adv-r.had.co.nz/Style.html
 
 ### Assignment
 1. Review your completed code and revise to good style.
