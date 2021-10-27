@@ -1,4 +1,4 @@
-## Readings
+## Targeted Readings
 
 
 - Forks and clones - http://jlord.us/git-it/challenges/forks_and_clones.html
@@ -9,6 +9,11 @@
 
 - Token Authentication - https://gist.github.com/jonjack/bf295d4170edeb00e96fb158f9b1ba3c
 
+## General Resources
+
+- [A Friendly GitHub Workshop](http://joeyklee.github.io/friendly-github-intro/)
+- [Friendly Introduction to GitHub](https://uf-repro.github.io/friendly-github-intro/)
+- [Reproducible Data Science: Version Control with Git](https://ecorepsci.github.io/reproducible-science/version-control-git.html)
 
 ## Setting up your repo
 - _Example repo `Danielcalza/introducing-agroecology`_
