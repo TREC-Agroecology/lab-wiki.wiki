@@ -40,6 +40,10 @@ This is the central organizing location for the TREC Agroecology Lab. Browse the
 - [Data Carpentry for Biologists](http://www.datacarpentry.org/semester-biology/)
 - [Statistics References](https://github.com/TREC-Agroecology/lab-wiki/wiki/Statistics-Readings)
 
+### Ally Skills
+- [Why Allies? Option 1](https://mediasite.video.ufl.edu/Mediasite/Play/8d01daf5e3904867a28148bd8f8672541d)
+- [Why Allies? Option 2](https://mediasite.video.ufl.edu/Mediasite/Play/afd1b01bc2364afb88e70e7e3c7c901f1d)
+
 ## Lab Meeting Schedules
 
 - [Fall 2021](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Meetings-Fall-2021) 
