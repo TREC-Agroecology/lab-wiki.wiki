@@ -167,10 +167,15 @@ data <- read_csv("your_data_file.csv")
 
 ### Assignment
 1. Complete your project as per your analysis plan.
-2. Include a paragraph on your learning experience and feedback for future students.
-3. Complete the following course assessment questions in an issue:
+2. Describe briefly your project and project files in the repository `README.MD`.
+   - Which files complete your project analysis that should be reviewed?
+   - Were there anything you attempted that are not included in the project analysis?
+   - What are the next steps in your analysis to complete in the future? 
+3. Include a paragraph on your learning experience and feedback for future students in the repository `README.MD`.
+4. Complete the following course assessment questions in the week 12 issue:
    - Were the readings effective to provide background information to complete the assignment?
    - Were the assignments helpful to practice programming topics presented in the reading?
    - Was the course effectively structured around your analysis plan?
    - What was your favorite thing about the course?
    - How can the course be improved for future students?
+5. Declare your project and assessment completion in the week 12 issue.
