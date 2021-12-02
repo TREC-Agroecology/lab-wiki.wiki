@@ -6,12 +6,12 @@ Each year you will have an evaluation for reporting to me, TREC, and/or AGR depe
 - Request the [AGR Graduate Student Evaluation](http://agronomy.ifas.ufl.edu/pdfs/forms/students/Graduate-Student-Evaluation-Form.rtf).
 - Complete the Evaluation Questions listed below in a `.txt` or `.docx` file.
 - Send me your evaluation materials for review.
-- Schedule a meeting to complete your evaluation before March 1 (will be adjusted to Dec 1 for 2021/2022).
+- Schedule a meeting to complete your evaluation before Dec 1.
 
 ## Lab Staff
 - Answer the Evaluation Questions listed below in a `.txt` or `.docx` file.
 - Send me your evaluation for review.
-- Schedule a meeting to complete your evaluation before March 1 (will be adjusted to Dec 1 for 2021/2022).
+- Schedule a meeting to complete your evaluation before Dec 1.
 
 ## Evaluation Questions
 ### Personal Reflection
