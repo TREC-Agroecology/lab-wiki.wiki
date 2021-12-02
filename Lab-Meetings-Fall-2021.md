@@ -12,7 +12,7 @@ Semester theme: Professional development.
 
 11/18 - Daniel. Topic: Organization, time management. 
 
-12/2 - Ajit.
+12/2 - Ajit. Effective presentations. *Will move to further date
 
 12/9 - Tamara/ Maria.
 
