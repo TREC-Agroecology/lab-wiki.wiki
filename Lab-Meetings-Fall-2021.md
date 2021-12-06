@@ -18,4 +18,4 @@ Semester theme: Professional development.
 
 _
 
-Supporting documents are located: groups > Agronomy > LAB_AE > Lab-meetings > Fall2021
+Supporting documents are located: TEAMS > TREC Agroecology > Lab meetings 
