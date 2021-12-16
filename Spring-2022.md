@@ -1,1 +1,15 @@
-1/16 - Suzanne Stapleton Zoom meeting
+1/13 - Tamara. Suzanne Stapleton Zoom meeting, literature search strategies and citation management
+
+1/27 -
+
+2/10 -
+
+2/24 -
+
+3/10 - Spring Break
+
+3/24 -
+
+4/7 -
+
+4/21 - Reading Days & Final Exams
