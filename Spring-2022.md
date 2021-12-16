@@ -1,4 +1,4 @@
-1/13 - Tamara. Suzanne Stapleton Zoom meeting, literature search strategies and citation management
+1/13 - Tamara. Suzanne Stapleton Zoom meeting, literature search strategies and citation management (tenative)
 
 1/27 -
 
