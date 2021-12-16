@@ -14,7 +14,7 @@ Semester theme: Professional development.
 
 12/2 - Ajit. Effective presentations. *Will move to further date
 
-12/9 - Tamara/ Maria - Thesis Writing
+12/16 - Tamara/ Maria - Thesis Writing
 
 _
 
