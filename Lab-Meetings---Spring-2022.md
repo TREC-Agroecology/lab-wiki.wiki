@@ -2,7 +2,9 @@
 
 1/27 - Tamara and Ajit. Critiquing two separate papers, qualitative vs. quantitative research studies. 
 
-2/10 - Daniel. 
+2/10 - Daniel. The critic of a plant diversity paper:
+Haddad, N., Crutsinger, G., Gross, K., Haarstad, J., & Tilman, D. (2010). Plant diversity and the stability of foodwebs. 
+Ecology Letters, 14(1), 42-46. doi: 10.1111/j.1461-0248.2010.01548.x
 
 2/24 - Da-Young.
 
