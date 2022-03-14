@@ -10,7 +10,8 @@ Ecology Letters, 14(1), 42-46. doi: 10.1111/j.1461-0248.2010.01548.x
 
 3/10 - **Spring Break**
 
-3/24 - Tamara.
+3/24 - Tamara. 
+Yao, Y., Miao, Y., Huang, S., Gao, L., Ma, X., Zhao, G., ... & Zhu, H. (2012). Active canopy sensor-based precision N management strategy for rice. Agronomy for sustainable development, 32(4), 925-933.
 
 4/7 - Ajit.
 
