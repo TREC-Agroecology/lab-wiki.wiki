@@ -27,6 +27,6 @@ T:\Unit\Administrative\HOW TO's\New Hire_Visitor  Orientation 8 20 18
 - [Sign up for GitHub](https://github.com/join?source=header-home)
 - Now that you are a lab member, you should request to be added to the lab's Github and the shared folder - this is where we manage and organize documents.
 - Send an email to Zack with your GitHub `username` to request access to the wiki. If you have never used Github before, follow the above link and sign up
-- Send another email to Zack to request access to the lab shared folder `Agronomy/`.
+- Send another email to Zack to ask if it's necessary to request access to the lab shared folder `Agronomy/`. In some cases, it may not be needed. (NOTE: There is currently no lab shared folder setup yet) 
 - Send another email to Zack with a picture and personal description for the [TREC Agroeoclogy Website](https://trec.ifas.ufl.edu/agroecology/people/).
 - Review 'Personnel Docs' on the [Wiki homepage](https://github.com/TREC-Agroecology/lab-wiki/wiki).
