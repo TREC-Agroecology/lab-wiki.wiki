@@ -1,6 +1,6 @@
 8/31 -  First general meeting. Introductions and welcomes. Setting up topics for the semester.
 
-Semester theme: 
+Semester theme: Scientific Writing. 
 
 9/7 - 
 
