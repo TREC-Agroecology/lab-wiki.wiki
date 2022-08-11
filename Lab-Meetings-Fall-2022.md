@@ -1,4 +1,4 @@
-8/24 -  First general meeting. Introductions and welcomes. Setting up topics for the semester.
+8/31 -  First general meeting. Introductions and welcomes. Setting up topics for the semester.
 
 Semester theme: Scientific Writing. 
 
