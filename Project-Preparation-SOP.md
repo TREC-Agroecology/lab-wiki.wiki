@@ -57,7 +57,8 @@
 - Irrigation Amount (per application) -
 
 #### To Do
-- [ ] Complete [TREC field work request](https://trec.ifas.ufl.edu/forms/-field-work-request/) for irrigation.
+- [ ] Complete [TREC fieldwork request](https://trec.ifas.ufl.edu/forms/-field-work-request/) for irrigation.
+- [ ] Review Chpt 3. (pg. 17-29) of the Vegetable Production Handbook [Principles and practices of Irrigation Management](https://uflorida.sharepoint.com/teams/TRECAgroecology/Shared%20Documents/Forms/AllItems.aspx?ga=1&id=%2Fteams%2FTRECAgroecology%2FShared%20Documents%2FGeneral%2FVegetable%20handbook%2FVegetable%20Handbook%2Epdf&parent=%2Fteams%2FTRECAgroecology%2FShared%20Documents%2FGeneral%2FVegetable%20handbook)
 
 ## Fertilizer Application
 - Label Name - 
