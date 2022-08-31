@@ -1,22 +1,18 @@
-8/31 -  First general meeting. Introductions and welcomes. Setting up topics for the semester.
-
+Meetings are 60-90 minutes. 
+If you have a short meeting, make a note, and someone else can copresent with you. 
+Remember to submit documents to the lab two weeks before the meeting date. 
 Semester theme: Scientific Writing. 
 
-9/7 - 
+9/8 -  
 
-9/21 -
+9/22 - 
 
-10/5 -
+10/6 -
 
-10/19 - 
+10/20 - 
 
-11/2 - 
+11/3 - 
 
-11/16 - 
+11/17 - 
 
-11/30 - 
-
-
- 
-
-
+12/1 - 
