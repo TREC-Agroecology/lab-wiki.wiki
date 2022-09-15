@@ -3,7 +3,7 @@ If you have a short meeting, make a note, and someone else can copresent with yo
 Remember to submit documents to the lab two weeks before the meeting date. 
 Semester theme: Scientific Writing. 
 
-9/8 -  
+9/15 -  Zack. 
 
 9/22 - 
 
