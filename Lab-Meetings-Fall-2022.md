@@ -3,11 +3,11 @@ If you have a short meeting, make a note, and someone else can copresent with yo
 Remember to submit documents to the lab two weeks before the meeting date. 
 Semester theme: Scientific Writing. 
 
-9/15 -  Zack. 
+9/15 - Zack. 
 
-9/22 - 
+9/22 - Daniel - Invasion Case Study
 
-10/6 -
+10/6 - Cliff - Practice Talk (45-60 min) + Tamara - Thesis (?)
 
 10/20 - 
 
@@ -16,3 +16,5 @@ Semester theme: Scientific Writing.
 11/17 - 
 
 12/1 - 
+
+?? Zack Agroecology 101 or Hemp Methods
