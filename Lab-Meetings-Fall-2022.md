@@ -9,7 +9,7 @@ Semester theme: Scientific Writing.
 
 10/6 - Cliff - Practice Talk (45-60 min) + Tamara - Thesis (?)
 
-10/20 - 
+10/20 - Ajit - Research Proposal - Hemp 
 
 11/3 - 
 
