@@ -7,7 +7,7 @@ Semester theme: Scientific Writing.
 
 9/22 - Daniel - Invasion Case Study
 
-10/6 - Cliff - Practice Talk (45-60 min) + Tamara - Thesis (?)
+10/6 - Cliff - Practice Talk (45-60 min) + Tamara - Thesis chapter 1
 
 10/20 - Ajit - Research Proposal - Hemp 
 
