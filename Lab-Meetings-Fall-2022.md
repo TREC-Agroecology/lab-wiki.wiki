@@ -11,7 +11,7 @@ Semester theme: Scientific Writing.
 
 10/20 - Ajit - Research Proposal - Hemp 
 
-11/3 - 
+11/3 - Da-Young - Research Proposal 
 
 11/17 - 
 
