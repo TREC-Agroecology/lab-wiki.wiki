@@ -13,8 +13,6 @@ Semester theme: Scientific Writing.
 
 11/3 - Da-Young - Research Proposal 
 
-11/17 - 
+11/17 - Canceled
 
-12/1 - 
-
-?? Zack Agroecology 101 or Hemp Methods
+12/1 - Tamara - Results and Discussion, Chapter 3
