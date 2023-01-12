@@ -1,6 +1,6 @@
 Meetings are 60-90 minutes. If you have a short meeting, make a note, and someone else can copresent with you. Remember to submit documents to the lab two weeks before the meeting date. Semester theme: ***TBD.
 
--1/12:
+-1/12: Zack, General meeting and choosing semester theme. 
 
 -1/26:
 
