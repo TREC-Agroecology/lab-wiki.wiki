@@ -2,9 +2,9 @@ Meetings are 60-90 minutes. If you have a short meeting, make a note, and someon
 
 -1/12: Zack, General meeting, announcements, and choosing semester theme. 
 
--1/26: Tamara, Chapter 3 Results with Tables & Figures 
+-1/26: Tamara, Chapter 3 results with tables and figures 
 
--2/9: Tamara, Thesis defense rehearsal in Teaching Building 
+-2/9: Tamara, Thesis defense rehearsal in teaching building 
 
 -2/23:
 
