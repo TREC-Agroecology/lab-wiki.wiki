@@ -6,11 +6,11 @@ Meetings are 60-90 minutes. If you have a short meeting, make a note, and someon
 
 -2/9: Tamara, Thesis defense rehearsal in teaching building 
 
--2/23:
+-2/23: Daniel, Chapter 1 general review. 
 
--3/9:
+-3/9: 
 
--3/23:
+-3/23: 
 
 -4/6:
 
