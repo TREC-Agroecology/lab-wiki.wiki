@@ -8,7 +8,7 @@ Meetings are 60-90 minutes. If you have a short meeting, make a note, and someon
 
 -2/23: Daniel, Chapter 1 general review. 
 
--3/9: 
+-3/9: Ajit, Chapter 2 hemp performance in US. 
 
 -3/23: 
 
