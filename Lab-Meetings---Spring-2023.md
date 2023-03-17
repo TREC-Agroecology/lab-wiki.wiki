@@ -2,16 +2,16 @@ Meetings are 60-90 minutes. If you have a short meeting, make a note, and someon
 
 -1/12: Zack, General meeting, announcements, and choosing semester theme. 
 
--1/26: Tamara, Chapter 3 results with tables and figures 
+-1/26: Tamara, Chapter 3 results review. 
 
--2/9: Tamara, Thesis defense rehearsal in teaching building 
+-2/9: Tamara, Thesis defense rehearsal in teaching building.
 
 -2/23: Tamara, Thesis defense in teaching building.
 
 -3/9: Daniel, Chapter 1 and 2 general review.
 
--3/23: Ajit, Chapter 2 hemp performance in US. 
+-3/23: Ajit, Chapter 2 hemp performance in the US. 
 
--4/6:
+-4/6: *** In-person lab interviews ***
 
 -4/20: 
