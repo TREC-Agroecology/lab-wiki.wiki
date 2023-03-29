@@ -12,6 +12,6 @@ Meetings are 60-90 minutes. If you have a short meeting, make a note, and someon
 
 -3/23: Ajit, Chapter 2 hemp performance in the US. 
 
--4/6: ***In-person lab interviews for interns*** 
+-4/6: *** In-person lab interviews for interns *** 
 
 -4/20: Cliff, Rare plants presentation rehearsal. and Da-Young, review of peanut paper. 
