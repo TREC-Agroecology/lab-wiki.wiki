@@ -1,0 +1,19 @@
+Meetings are 60-90 minutes. If you have a short meeting, make a note, and someone else can copresent with you. Remember to submit documents to the lab two weeks before the meeting date. Semester theme: Writing.
+
+- 8/24 - First meeting of the semester. 
+
+- 9/7 - 
+
+- 9/21 - 
+
+- 10/5 - 
+
+- 10/19 - 
+
+- 11/2 - 
+
+- 11/16 - 
+
+- 11/30 - 
+
+- 12/14 - ?
