@@ -4,13 +4,20 @@ Semester theme: Writing.
 
 - 1/11 - First meeting of the semester. 
 
--  
+-  1/25 - 
 
-- 
+- 2/8 -
 
-- 
+- 2/22 - 
 
-- 
+- 3/7 - 
+
+- 3/21 - 
+
+- 4/4 -
+
+- 4/18 - 
+
 
 
 
