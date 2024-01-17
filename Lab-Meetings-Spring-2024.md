@@ -4,9 +4,9 @@ Semester theme: Writing.
 
 - 1/11 - First meeting of the semester. 
 
--  1/25 - 
+- 1/25 - 
 
-- 2/8 -
+- 2/8 - Fertilizer Imaging Paper - Review (Tamara)
 
 - 2/22 - 
 
