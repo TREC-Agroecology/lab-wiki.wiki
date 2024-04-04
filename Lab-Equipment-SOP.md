@@ -47,8 +47,8 @@ Select `Cancel` to close the menu and start over.
 - `SPAD` is Soil Plant Analysis Development. 
 
 # Oakton. pH6+ Meter. 
-- Information take from [owners manual](http://www.4oakton.com/Manuals/pHORPIon/Manual%20for%20pH%205%20-%206%20and%20Ion%206.pdf)
-## Operation and Mesurement 
+- Information taken from [owners manual](http://www.4oakton.com/Manuals/pHORPIon/Manual%20for%20pH%205%20-%206%20and%20Ion%206.pdf)
+## Operation and Measurement
 - There are four (4) keys on its splashproof keypad. The common keys are `ON/OFF`, `HOLD/ENTER`, `CAL`, and `MODE`.
 - `ON/OFF`: Powers meter on and off. Meter starts up in the mode that you last switched off from.
 - `MODE/INC`: Selects measurement mode for Ion, mV, pH, and Temperature. Increment button for mV calibration.
