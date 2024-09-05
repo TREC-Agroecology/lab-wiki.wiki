@@ -6,7 +6,7 @@ Semester theme: Writing.
 
 * 9/12 - Bruno, presentation practice. 
 
-* 9/26 - 
+* 9/26 - Da-Young, "Evaluation and application of DSSAT CROPGRO-Peanut model for aflatoxin risk prediction in Southern Georgia"
 
 * 10/10 -
 
