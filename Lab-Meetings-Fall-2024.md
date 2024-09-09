@@ -8,7 +8,7 @@ Semester theme: Writing.
 
 * 9/26 - Da-Young, "Evaluation and application of DSSAT CROPGRO-Peanut model for aflatoxin risk prediction in Southern Georgia"
 
-* 10/10 -
+* 10/10 - Ajit Williams  "Comparing Agronomic Performance of Industrial Hemp Varieties for Suitable Production in The United States"
 
 * 10/24 -
 
