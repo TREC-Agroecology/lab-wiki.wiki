@@ -12,7 +12,7 @@ Semester theme: Writing.
 
 * 10/24 -
 
-* 11/7 - 
+* 11/7 - Kiara, Non-thesis seminar
 
 * 11/21 - Alamgeer, "Hemp Figures"
 
