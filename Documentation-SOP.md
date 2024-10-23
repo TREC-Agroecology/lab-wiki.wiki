@@ -15,5 +15,5 @@ The follow items are the recommended way to keep a well structured documentation
 - full frame image of each treatment
 - overhead or aerial image of the entire experiment
 - best example or most interesting observation
+- action shot or "best team"
 - 30-90 second video that shows each treatment and the experimental layout. *Pause on or zoom into interesting observations.*
-- action shot or "best team"  
