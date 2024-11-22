@@ -8,12 +8,10 @@ Semester theme: Writing.
 
 * 9/26 - Da-Young, "Evaluation and application of DSSAT CROPGRO-Peanut model for aflatoxin risk prediction in Southern Georgia"
 
-* 10/10 - 
-
 * 10/24 - Ajit Williams, "Incorporating FDACS Data Management Standards"
 
 * 11/7 - Kiara, Exit seminar/presentation
 
 * 11/21 - Alamgeer, "Hemp Figures"
 
-* 12/5 - 
+* 12/5 - Zack, 3pm seminar from Gainesville
