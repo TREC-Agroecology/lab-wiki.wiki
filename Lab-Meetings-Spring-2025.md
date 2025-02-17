@@ -12,7 +12,7 @@ Semester theme: none
 
 3/27 - 
 
-4/10 - 
+4/10 - Da-Young; Chapter 3 
 
 4/24 - 
 
