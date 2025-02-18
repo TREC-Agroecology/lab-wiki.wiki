@@ -10,7 +10,7 @@ Semester theme: none
 
 3/13 -
 
-3/27 - 
+3/27 - Kiara; Agroecology through current bibliographic analysis
 
 4/10 - Da-Young; Chapter 3 
 
