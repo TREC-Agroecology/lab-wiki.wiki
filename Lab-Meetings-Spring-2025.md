@@ -6,7 +6,7 @@ Semester theme: none
 
 2/13 - Follow-up meeting
 
-2/27 - 
+2/27 - Canceled
 
 3/13 - Ajit; FDACS data seminar --> BMP for data 
 
