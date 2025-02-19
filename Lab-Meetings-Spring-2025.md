@@ -4,11 +4,11 @@ Semester theme: none
 
 1/30 - First meeting of the semester.
 
-2/13 - 
+2/13 - Follow-up meeting
 
 2/27 - 
 
-3/13 -
+3/13 - Ajit; FDACS data seminar --> BMP for data 
 
 3/27 - Kiara; Agroecology through current bibliographic analysis
 
