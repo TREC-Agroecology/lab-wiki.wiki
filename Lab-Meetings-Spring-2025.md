@@ -10,10 +10,10 @@ Semester theme: none
 
 3/13 - Ajit; FDACS data seminar --> BMP for data 
 
-3/27 - Kiara; Agroecology through current bibliographic analysis
+3/27 - 
 
 4/10 - Da-Young; Chapter 3 
 
-4/24 - 
+4/24 - Kiara; Agroecology through current bibliographic analysis
 
 5/8 - 
