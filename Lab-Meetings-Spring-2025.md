@@ -12,7 +12,7 @@ Semester theme: none
 
 3/27 - Cliff; TREC Plant Tour (Blks 13-16)
 
-4/10 - Da-Young; Chapter 3 
+4/10 - Bruno, PhD proposal
 
 4/24 - Kiara; Agroecology through current bibliographic analysis
 
