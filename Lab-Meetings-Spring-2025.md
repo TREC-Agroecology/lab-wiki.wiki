@@ -14,6 +14,6 @@ Semester theme: none
 
 4/10 - Bruno, PhD proposal (45 minutes) | Da-Young, Chapter 3 (45 minutes)
 
-4/24 - Alam; Hemp Paper Discussion
+4/24 - Alam; Hemp Paper Discussion (45 minutes) | Kiara; Agroecology through current bibliographic analysis (45 minutes)
 
-5/8 - Kiara; Agroecology through current bibliographic analysis
+5/8 - 
