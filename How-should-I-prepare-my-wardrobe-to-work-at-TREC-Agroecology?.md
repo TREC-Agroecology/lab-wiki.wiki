@@ -36,6 +36,4 @@ Water bottle - stay hydrated; no excuses
 
 Sunscreen - wear sunscreen or cover up
 
-Mask - these are COVID times; have a mask handy
-
 Extra clothes - you never know how your day will go; keep a spare around; shower is in the field office 
