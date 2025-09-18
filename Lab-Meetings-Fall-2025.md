@@ -4,7 +4,7 @@ Semester theme: none
 
 9/4 - First meeting of the semester.
 
-9/18 - 
+9/18 - Postponed
 
 10/2 -
 
