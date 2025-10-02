@@ -10,7 +10,7 @@ Semester theme: none
 
 10/16 -
 
-10/30 -
+10/30 - Bruno Rozzi (Oral CANVAS presentation)
 
 11/13 - Last meeting of the semester.
 
