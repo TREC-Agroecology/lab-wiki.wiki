@@ -11,6 +11,7 @@ Semester theme: none
 10/16 -
 
 10/30 - Bruno Rozzi (Oral CANVAS presentation)
+        Ajit Williams (Poster presentation) *** Is this to be shifted to 11/6?
 
 11/13 - Last meeting of the semester.
 
