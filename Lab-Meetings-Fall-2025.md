@@ -6,9 +6,9 @@ Semester theme: none
 
 9/18 - Postponed
 
-10/2 -
+10/2 - Lab meeting
 
-10/16 -
+10/16 - ISHS presentation (Zack)
 
 10/30 - Bruno Rozzi (Oral CANVAS presentation)
 
