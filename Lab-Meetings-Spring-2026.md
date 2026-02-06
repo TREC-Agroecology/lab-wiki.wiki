@@ -4,8 +4,8 @@ Semester theme: Intelligence-style resource and oral pitch
 
 2/12 - Pine Rockland oral pitch (Tamara)
 
-3/12 - Alamgeer
+3/12 - (Alamgeer)
 
-4/16 - Ajit
+4/16 - (Ajit)
 
 5/14 - 
