@@ -6,6 +6,6 @@ Semester theme: Intelligence-style resource and oral pitch
 
 3/12 - (Alamgeer)
 
-4/16 - (Ajit)
+4/16 - Agrivoltaics R Shiny App (Ajit)
 
 5/14 - 
