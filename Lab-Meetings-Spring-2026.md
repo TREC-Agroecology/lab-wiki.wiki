@@ -4,8 +4,8 @@ Semester theme: Intelligence-style resource and oral pitch
 
 2/12 - Pine Rockland oral pitch (Tamara)
 
-3/12 - (Alamgeer)
+3/12 - PhD Research Proposal (Alamgeer) & Data Policy Guides (Ajit)
 
 4/16 - Agrivoltaics R Shiny App (Ajit)
 
-5/14 - 
+5/14 - (Bruno)
